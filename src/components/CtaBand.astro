@@ -1,0 +1,48 @@
+---
+import { ArrowRight, Phone } from '@lucide/astro';
+import Photo from './Photo.astro';
+import { photos } from '../data/images';
+import { company } from '../data/site';
+
+export interface Props {
+  title?: string;
+  text?: string;
+  href?: string;
+  label?: string;
+}
+
+const {
+  title = 'Tell us what you need to source, build or develop.',
+  text = 'Send a list, a scope of works or a brief description of the problem. We will respond with a clear quotation and the next steps.',
+  href = '/request-quote',
+  label = 'Request a Quote',
+} = Astro.props;
+---
+
+<section
+  class="on-dark relative isolate overflow-hidden bg-navy-900 text-white"
+  aria-labelledby="cta-title"
+>
+  <div class="absolute inset-y-0 right-0 -z-10 hidden w-[42%] lg:block">
+    <Photo photo={photos.structureProgress} sizes="42vw" class="h-full" />
+    <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/40 to-transparent"></div>
+  </div>
+  <div class="grid-lines absolute inset-0 -z-20" aria-hidden="true"></div>
+  <div class="container-site py-20 lg:py-24">
+    <div class="max-w-2xl">
+      <p class="eyebrow">Start a conversation</p>
+      <h2 id="cta-title" class="h-section mt-5 text-white">
+        {title}
+      </h2>
+      <p class="mt-6 text-lg leading-relaxed text-white/80">{text}</p>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+        <a href={href} class="btn btn-primary">
+          {label} <ArrowRight size={18} aria-hidden="true" />
+        </a>
+        <a href={`tel:${company.phones[0]?.e164}`} class="btn btn-ghost-light">
+          <Phone size={18} aria-hidden="true" /> {company.phones[0]?.display}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

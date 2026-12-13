@@ -1,0 +1,142 @@
+---
+/**
+ * Illustrated "technical plate" used where suitable licensed photography
+ * is not yet available. Built from the brand palette and Lucide icons;
+ * decorative only.
+ */
+import Icon from './Icon.astro';
+import type { IconName } from '../data/icons';
+
+export interface Props {
+  variant: 'supply' | 'innovate';
+  class?: string;
+  label?: string;
+}
+
+const { variant, class: className, label } = Astro.props;
+
+const supply: { icon: IconName; code: string }[] = [
+  { icon: 'drill', code: 'A.01' },
+  { icon: 'hammer', code: 'A.02' },
+  { icon: 'ruler', code: 'A.03' },
+  { icon: 'nut', code: 'B.01' },
+  { icon: 'plug', code: 'B.04' },
+  { icon: 'droplet', code: 'B.05' },
+  { icon: 'flame', code: 'C.01' },
+  { icon: 'hard-hat', code: 'C.05' },
+  { icon: 'shovel', code: 'D.01' },
+];
+
+// Network diagram for the technology plate: node positions in a 400×300 box.
+const nodes = [
+  { x: 60, y: 60 },
+  { x: 60, y: 240 },
+  { x: 340, y: 60 },
+  { x: 340, y: 240 },
+  { x: 200, y: 30 },
+  { x: 200, y: 270 },
+];
+---
+
+<div
+  class:list={[
+    'grid-lines isolate overflow-hidden bg-navy-900',
+    !className?.includes('absolute') && 'relative',
+    className,
+  ]}
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+>
+  <div class="absolute -right-24 -bottom-24 -z-10 size-96 rounded-full border-[28px] border-green-600/25"></div>
+  {variant === 'supply' ? (
+    <div class="plate-frame absolute inset-0 grid place-items-center">
+      <div class="plate-grid grid grid-cols-3 gap-px bg-white/15">
+        {supply.map((s, i) => (
+          <div
+            class:list={[
+              'relative grid aspect-square place-items-center',
+              i === 4 ? 'bg-green-700' : 'bg-navy-900',
+            ]}
+          >
+            <span
+              class:list={[
+                'plate-code absolute top-2 left-2.5 font-display text-[0.65rem] font-bold tracking-wider',
+                i === 4 ? 'text-white' : 'text-white/80',
+              ]}
+            >
+              {s.code}
+            </span>
+            <Icon
+              name={s.icon}
+              size={44}
+              strokeWidth={1.25}
+              class={i === 4 ? 'text-white' : 'text-white/85'}
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  ) : (
+    <svg
+      viewBox="0 0 400 300"
+      class="absolute inset-0 h-full w-full p-[9%]"
+      preserveAspectRatio="xMidYMid meet"
+      fill="none"
+    >
+      <g stroke="rgb(255 255 255 / 0.35)" stroke-width="1">
+        {nodes.map((n) => (
+          <line x1="200" y1="150" x2={n.x} y2={n.y} />
+        ))}
+        <line x1="60" y1="60" x2="200" y2="30" />
+        <line x1="340" y1="60" x2="200" y2="30" />
+        <line x1="60" y1="240" x2="200" y2="270" />
+        <line x1="340" y1="240" x2="200" y2="270" />
+      </g>
+      <circle cx="200" cy="150" r="86" stroke="rgb(31 176 74 / 0.5)" stroke-dasharray="3 6" />
+      <circle cx="200" cy="150" r="58" stroke="rgb(255 255 255 / 0.25)" />
+      {nodes.map((n, i) => (
+        <g>
+          <rect
+            x={n.x - 16}
+            y={n.y - 16}
+            width="32"
+            height="32"
+            fill={i === 2 ? '#0b9a33' : '#04244f'}
+            stroke="rgb(255 255 255 / 0.7)"
+          />
+          <rect x={n.x - 7} y={n.y - 6} width="14" height="9" stroke="white" stroke-width="1.5" />
+          <line
+            x1={n.x - 4}
+            y1={n.y + 7}
+            x2={n.x + 4}
+            y2={n.y + 7}
+            stroke="white"
+            stroke-width="1.5"
+          />
+        </g>
+      ))}
+      <path
+        d="M200 112 l32 12 v24 c0 22 -14 36 -32 44 c-18 -8 -32 -22 -32 -44 v-24 z"
+        fill="#077a2b"
+        stroke="white"
+        stroke-width="2"
+      />
+      <path d="M186 152 l10 10 l20 -22" stroke="white" stroke-width="3" />
+    </svg>
+  )}
+</div>
+
+<style>
+  .plate-frame {
+    container-type: size;
+  }
+  @container (max-height: 300px) {
+    .plate-code {
+      display: none;
+    }
+  }
+  .plate-grid {
+    width: min(82cqw, 82cqh, 30rem);
+  }
+</style>

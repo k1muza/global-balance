@@ -1,0 +1,315 @@
+---
+import { Mail, Copy, Phone, MessageCircle, CircleAlert, Info } from '@lucide/astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { divisions } from '../data/divisions';
+import { company, enquiry } from '../data/site';
+
+const config = {
+  email: company.email,
+  companyName: company.shortName,
+  whatsapp: enquiry.whatsapp.enabled ? enquiry.whatsapp.number : null,
+  formEndpoint: enquiry.formEndpoint,
+  divisions: divisions.map((d) => ({
+    slug: d.slug,
+    name: d.name,
+    categories: d.enquiryCategories,
+  })),
+};
+---
+
+<BaseLayout
+  title="Request a Quote"
+  description="Request a quotation from Global Balance Investments for tools, hardware and industrial supplies, construction and engineering support, or software and computer security solutions."
+>
+  <section class="border-b border-line bg-paper">
+    <div class="container-site py-10 lg:py-14">
+      <Breadcrumbs items={[{ label: 'Request a Quote', href: '/request-quote' }]} />
+      <div class="mt-8 grid gap-6 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-7">
+          <p class="eyebrow">Request a quote</p>
+          <h1 class="mt-5 font-display text-[2.25rem] leading-[1.06] font-extrabold tracking-[-0.03em] sm:text-5xl">
+            Tell us what you need.
+          </h1>
+        </div>
+        <p class="lead lg:col-span-5">
+          Complete the form and we will prepare an email to our team with your details. You stay in
+          control: nothing is sent until you press Send.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 lg:py-20">
+    <div class="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
+      <form class="lg:col-span-8" novalidate data-quote-form aria-describedby="form-intro">
+        <p id="form-intro" class="mb-8 text-sm text-muted">
+          Fields marked{' '}
+          <span class="font-bold text-red-700" aria-hidden="true">
+            *
+          </span>
+          <span class="sr-only">required</span> are required.
+        </p>
+
+        <div class="hidden" role="alert" tabindex="-1" data-error-summary>
+          <div class="mb-8 border-l-4 border-red-700 bg-red-50 p-5">
+            <p class="flex items-center gap-2 font-display font-bold text-red-800">
+              <CircleAlert size={18} aria-hidden="true" /> Please correct the following:
+            </p>
+            <ul class="mt-2 list-disc space-y-1 pl-6 text-sm text-red-800" data-error-list></ul>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend class="font-display text-xl font-extrabold text-navy-900">Your details</legend>
+          <div class="mt-6 grid gap-6 sm:grid-cols-2">
+            <div>
+              <label for="q-name" class="field-label">
+                Full name{' '}
+                <span class="text-red-700" aria-hidden="true">
+                  *
+                </span>
+              </label>
+              <input
+                id="q-name"
+                name="name"
+                type="text"
+                class="field-input"
+                autocomplete="name"
+                required
+                aria-describedby="q-name-error"
+              />
+              <p id="q-name-error" class="field-error hidden" data-error-for="name"></p>
+            </div>
+            <div>
+              <label for="q-company" class="field-label">
+                Company or organisation <span class="font-normal text-subtle">(optional)</span>
+              </label>
+              <input
+                id="q-company"
+                name="company"
+                type="text"
+                class="field-input"
+                autocomplete="organization"
+              />
+            </div>
+            <div>
+              <label for="q-email" class="field-label">
+                Email address{' '}
+                <span class="text-red-700" aria-hidden="true">
+                  *
+                </span>
+              </label>
+              <input
+                id="q-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                class="field-input"
+                autocomplete="email"
+                required
+                aria-describedby="q-email-error"
+              />
+              <p id="q-email-error" class="field-error hidden" data-error-for="email"></p>
+            </div>
+            <div>
+              <label for="q-phone" class="field-label">
+                Telephone <span class="font-normal text-subtle">(optional)</span>
+              </label>
+              <input
+                id="q-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                class="field-input"
+                autocomplete="tel"
+                placeholder="+263 …"
+                aria-describedby="q-phone-hint q-phone-error"
+              />
+              <p id="q-phone-hint" class="mt-2 text-sm text-subtle">
+                Include your country code if outside Zimbabwe.
+              </p>
+              <p id="q-phone-error" class="field-error hidden" data-error-for="phone"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="mt-12">
+          <legend class="font-display text-xl font-extrabold text-navy-900">
+            Your requirement
+          </legend>
+          <div class="mt-6 grid gap-6 sm:grid-cols-2">
+            <div>
+              <label for="q-division" class="field-label">
+                Business division{' '}
+                <span class="text-red-700" aria-hidden="true">
+                  *
+                </span>
+              </label>
+              <select
+                id="q-division"
+                name="division"
+                class="field-input"
+                required
+                aria-describedby="q-division-error"
+              >
+                <option value="">Select a division</option>
+                {divisions.map((d) => (
+                  <option value={d.slug}>{d.name}</option>
+                ))}
+                <option value="not-sure">Not sure / more than one</option>
+              </select>
+              <p id="q-division-error" class="field-error hidden" data-error-for="division"></p>
+            </div>
+            <div>
+              <label for="q-category" class="field-label">
+                Product or service category <span class="font-normal text-subtle">(optional)</span>
+              </label>
+              <select id="q-category" name="category" class="field-input" disabled>
+                <option value="">Select a division first</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="q-details" class="field-label">
+                Description of requirements{' '}
+                <span class="text-red-700" aria-hidden="true">
+                  *
+                </span>
+              </label>
+              <textarea
+                id="q-details"
+                name="details"
+                rows="7"
+                class="field-input min-h-40 leading-relaxed"
+                required
+                aria-describedby="q-details-hint q-details-error"
+                placeholder="Items and quantities, scope of works, location, timeline or any other detail that helps us quote accurately."
+              ></textarea>
+              <p id="q-details-hint" class="mt-2 text-sm text-subtle">
+                At least 20 characters. You can attach drawings or lists in your email.
+              </p>
+              <p id="q-details-error" class="field-error hidden" data-error-for="details"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="mt-10 border-t border-line pt-8">
+          <button type="submit" class="btn btn-primary w-full sm:w-auto" data-submit>
+            <Mail size={18} aria-hidden="true" />
+            <span data-submit-label>
+              {enquiry.formEndpoint ? 'Send enquiry' : 'Open in my email application'}
+            </span>
+          </button>
+          {!enquiry.formEndpoint && (
+            <p class="mt-4 flex max-w-2xl gap-2 text-sm leading-relaxed text-muted">
+              <Info size={16} aria-hidden="true" class="mt-0.5 shrink-0 text-navy-700" />
+              This opens your own email application with the enquiry addressed to {company.email}.
+              Review it and press Send to deliver it.
+            </p>
+          )}
+        </div>
+
+        <div class="mt-10 hidden border-2 border-navy-800" tabindex="-1" data-result>
+          <div class="flex items-start gap-3 bg-navy-900 p-5 text-white">
+            <Mail size={20} aria-hidden="true" class="mt-0.5 shrink-0 text-green-500" />
+            <div aria-live="polite">
+              <p class="font-display font-bold" data-result-title>
+                Your enquiry is ready
+              </p>
+              <p class="mt-1 text-sm text-white/80" data-result-text>
+                Your email application should now be open with this enquiry. It has not been sent
+                yet: please review it and press Send.
+              </p>
+            </div>
+          </div>
+          <div class="p-5">
+            <label for="q-preview" class="field-label">
+              Enquiry text
+            </label>
+            <textarea
+              id="q-preview"
+              readonly
+              rows="10"
+              class="field-input bg-paper font-mono text-sm"
+              data-preview
+            ></textarea>
+            <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a href="#" class="btn btn-secondary" data-mailto>
+                <Mail size={18} aria-hidden="true" /> Open email again
+              </a>
+              <button type="button" class="btn btn-secondary" data-copy>
+                <Copy size={18} aria-hidden="true" /> <span data-copy-label>Copy enquiry</span>
+              </button>
+              {enquiry.whatsapp.enabled && (
+                <a href="#" class="btn btn-secondary" data-whatsapp target="_blank" rel="noopener">
+                  <MessageCircle size={18} aria-hidden="true" /> Send via WhatsApp
+                </a>
+              )}
+            </div>
+            <p class="mt-4 text-sm text-muted">
+              If your email application did not open, copy the enquiry and email it to
+              <a
+                href={`mailto:${company.email}`}
+                class="font-semibold text-navy-900 underline underline-offset-4"
+              >
+                {company.email}
+              </a>
+              .
+            </p>
+          </div>
+        </div>
+      </form>
+
+      <aside class="lg:col-span-4" aria-labelledby="aside-title">
+        <div class="lg:sticky lg:top-32">
+          <div class="bg-navy-900 p-7 text-white on-dark">
+            <h2 id="aside-title" class="font-display text-xl font-bold text-white">
+              Prefer to call?
+            </h2>
+            <p class="mt-2 text-white/75">Speak to us directly about your requirement.</p>
+            <ul class="mt-6 space-y-3">
+              {company.phones.map((p) => (
+                <li>
+                  <a
+                    href={`tel:${p.e164}`}
+                    class="flex min-h-11 items-center gap-3 font-display text-lg font-bold hover:text-green-500"
+                  >
+                    <Phone size={18} aria-hidden="true" class="text-green-500" /> {p.display}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="border border-t-0 border-line p-7">
+            <h2 class="font-display font-bold">What helps us quote quickly</h2>
+            <ul class="mt-4 space-y-3 text-muted">
+              <li class="flex gap-3">
+                <span class="mt-2.5 h-0.5 w-3 shrink-0 bg-green-600" aria-hidden="true"></span>Item
+                names, sizes and quantities
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-2.5 h-0.5 w-3 shrink-0 bg-green-600" aria-hidden="true"></span>Site
+                location and required timeline
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-2.5 h-0.5 w-3 shrink-0 bg-green-600" aria-hidden="true"></span>
+                Drawings, photos or a bill of quantities
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-2.5 h-0.5 w-3 shrink-0 bg-green-600" aria-hidden="true"></span>Any
+                procurement reference numbers
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <script is:inline type="application/json" id="quote-config" set:html={JSON.stringify(config)} />
+</BaseLayout>
+
+<script>
+  import { initQuoteForm } from '../scripts/quote-form';
+  initQuoteForm();
+</script>

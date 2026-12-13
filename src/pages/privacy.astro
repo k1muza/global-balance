@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { company, enquiry } from '../data/site';
+
+const updated = '14 December 2026';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="How Global Balance Investments handles personal information shared through this website and enquiries."
+>
+  <section class="border-b border-line bg-paper">
+    <div class="container-site py-10 lg:py-14">
+      <Breadcrumbs items={[{ label: 'Privacy Policy', href: '/privacy' }]} />
+      <h1 class="mt-8 font-display text-[2.25rem] leading-tight font-extrabold tracking-[-0.03em] sm:text-5xl">
+        Privacy Policy
+      </h1>
+      <p class="mt-4 text-muted">Last updated {updated}</p>
+    </div>
+  </section>
+  <article class="container-site py-14 lg:py-20">
+    <div class="policy max-w-3xl text-lg leading-relaxed text-ink">
+      <p>
+        This policy explains how {company.legalName} (“we”, “us”) handles personal information in
+        connection with this website. We aim to collect only what we need to respond to your
+        enquiries.
+      </p>
+      <h2>Information we collect</h2>
+      <p>
+        This website does not use analytics, advertising cookies or tracking scripts, and it does
+        not store the information you type into the quotation form.
+      </p>
+      {enquiry.formEndpoint ? (
+        <p>
+          When you submit the quotation form, your details are sent to a form-handling service so
+          that we can receive your enquiry.
+        </p>
+      ) : (
+        <p>
+          When you use the quotation form, the details you enter are placed into an email in your
+          own email application. Nothing is sent to us until you choose to send that email.
+        </p>
+      )}
+      <p>
+        When you contact us by email or telephone, we receive the information you choose to share,
+        such as your name, organisation, contact details and the details of your requirement.
+      </p>
+      <h2>How we use it</h2>
+      <ul>
+        <li>To respond to enquiries and prepare quotations.</li>
+        <li>To supply products and deliver services you request.</li>
+        <li>To keep business and accounting records as required by law.</li>
+      </ul>
+      <p>We do not sell personal information or use it for unrelated marketing.</p>
+      <h2>Sharing</h2>
+      <p>
+        We may share relevant details with suppliers or professional partners when this is necessary
+        to fulfil your request, for example to source a product or deliver a specialist service.
+      </p>
+      <h2>Retention and security</h2>
+      <p>
+        We keep personal information only for as long as needed for the purposes above and for our
+        legal obligations, and we take reasonable steps to protect it.
+      </p>
+      <h2>Your rights</h2>
+      <p>
+        You may ask to see, correct or delete the personal information we hold about you, subject to
+        our legal obligations, including those under Zimbabwe’s Cyber and Data Protection Act.
+      </p>
+      <h2>External links</h2>
+      <p>
+        The “Get directions” link opens Google Maps, which is operated by Google under its own
+        privacy policy.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, email <a href={`mailto:${company.email}`}>{company.email}</a> or
+        write to us at {company.address.street}, {company.address.suburb}, {company.address.city},{' '}
+        {company.address.country}.
+      </p>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .policy :global(h2) {
+    margin-top: 2.75rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+  }
+  .policy :global(p),
+  .policy :global(ul) {
+    margin-top: 1rem;
+  }
+  .policy :global(ul) {
+    list-style: disc;
+    padding-left: 1.5rem;
+  }
+  .policy :global(li + li) {
+    margin-top: 0.4rem;
+  }
+  .policy :global(a) {
+    color: var(--color-navy-800);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>
