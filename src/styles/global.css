@@ -1,7 +1,4 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/manrope/wght.css';
-@import '@fontsource-variable/inter/wght.css';
-@source '../content';
 
 /* Design tokens, derived from the corporate logo. */
 @theme {
@@ -10,34 +7,38 @@
   --color-navy-800: #062f66;
   --color-navy-700: #0a3f84;
   --color-navy-600: #1a5299;
+  --color-navy-200: #c3d1e4;
   --color-navy-100: #e3eaf4;
   --color-navy-50: #f1f5fa;
+  --color-green-800: #06652a;
   --color-green-700: #077a2b;
   --color-green-600: #0b9a33;
   --color-green-500: #1fb04a;
+  --color-green-400: #5fd082;
   --color-green-100: #ddf3e3;
-  --color-paper: #f6f8fa;
+  --color-paper: #f5f7f9;
+  --color-stone: #eef1f4;
   --color-line: #d9e0e9;
+  /* Form and control boundaries: 4.1:1 against white (WCAG 1.4.11). */
+  --color-field: #6e7c91;
   --color-ink: #182230;
-  --color-muted: #4a5568;
-  --color-subtle: #586377;
+  --color-muted: #48546a;
 
-  --font-display: 'Manrope Variable', 'Segoe UI', system-ui, sans-serif;
-  --font-sans: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: var(--font-manrope), 'Segoe UI', system-ui, sans-serif;
+  --font-sans: var(--font-inter), 'Segoe UI', system-ui, sans-serif;
 
-  --container-site: 82rem;
+  --container-site: 80rem;
   --radius-xs: 2px;
 }
 
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 5.5rem;
   }
   body {
     @apply bg-white font-sans text-ink antialiased;
     font-feature-settings: 'cv11', 'ss01';
-    text-rendering: optimizeLegibility;
   }
   h1,
   h2,
@@ -54,13 +55,15 @@
     outline: 3px solid var(--color-green-600);
     outline-offset: 3px;
   }
-  .on-dark :focus-visible,
-  .on-dark:focus-visible {
-    outline-color: #7be09a;
+  .on-dark :focus-visible {
+    outline-color: var(--color-green-400);
   }
   ::selection {
     background: var(--color-green-100);
     color: var(--color-navy-900);
+  }
+  [hidden] {
+    display: none !important;
   }
 }
 
@@ -69,110 +72,193 @@
     @apply mx-auto w-full max-w-(--container-site) px-5 sm:px-8 lg:px-10;
   }
 
+  /* Vertical rhythm: 48px mobile, 96px desktop. */
+  .section {
+    @apply py-12 sm:py-16 lg:py-24;
+  }
+  .section-tight {
+    @apply py-10 sm:py-12 lg:py-16;
+  }
+
   /* Eyebrow: echoes the slanted banner of the logo. */
   .eyebrow {
-    @apply inline-flex items-center gap-3 font-display text-[0.78rem] font-bold tracking-[0.16em] text-green-700 uppercase;
+    @apply inline-flex items-center gap-2.5 font-display text-[0.8rem] font-bold tracking-[0.14em] text-green-700 uppercase;
   }
   .eyebrow::before {
     content: '';
-    width: 1.75rem;
-    height: 0.35rem;
+    width: 1.5rem;
+    height: 0.3rem;
     background: currentColor;
     transform: skewX(-24deg);
   }
-  .on-dark .eyebrow,
-  .eyebrow-light {
-    @apply text-green-500;
+  .on-dark .eyebrow {
+    @apply text-green-400;
   }
 
   .h-display {
-    @apply font-display font-extrabold text-[2.5rem] leading-[1.04] sm:text-[3.25rem] lg:text-[4rem];
-    letter-spacing: -0.035em;
+    @apply font-display text-[2.2rem] leading-[1.08] font-extrabold sm:text-[2.9rem] lg:text-[3.4rem];
+    letter-spacing: -0.032em;
   }
-  .h-section {
-    @apply font-display font-extrabold text-[1.9rem] leading-[1.1] sm:text-[2.4rem] lg:text-[2.75rem];
+  .h-page {
+    @apply font-display text-[2rem] leading-[1.1] font-extrabold sm:text-[2.6rem] lg:text-[3rem];
     letter-spacing: -0.03em;
   }
+  .h-section {
+    @apply font-display text-[1.7rem] leading-[1.15] font-extrabold sm:text-[2.1rem] lg:text-[2.4rem];
+    letter-spacing: -0.028em;
+  }
+  .h-card {
+    @apply font-display text-xl leading-snug font-bold;
+  }
   .lead {
-    @apply text-lg leading-relaxed text-muted sm:text-xl;
+    @apply text-[1.075rem] leading-relaxed text-muted sm:text-lg;
+  }
+  .on-dark .lead {
+    @apply text-navy-100;
+  }
+  .measure {
+    max-width: 62ch;
   }
 
   .btn {
-    @apply relative inline-flex min-h-12 items-center justify-center gap-2.5 px-6 py-3 font-display text-[0.95rem] font-bold tracking-[0.01em] transition-colors duration-200;
+    @apply relative inline-flex min-h-12 items-center justify-center gap-2.5 px-6 py-3 text-center font-display text-[0.95rem] font-bold transition-colors duration-200;
     border-radius: var(--radius-xs);
   }
   .btn-primary {
-    @apply bg-green-700 text-white hover:bg-navy-800;
+    @apply bg-green-700 text-white hover:bg-green-800;
   }
-  .btn-primary::after {
+  /*
+   * Signature slanted tip, echoing the angled banner in the logo. The wedge
+   * sits outside the box (reserved with margin) so focus rings stay intact.
+   */
+  .btn-primary,
+  .btn-light {
+    margin-right: 0.7rem;
+  }
+  .btn-primary::after,
+  .btn-light::after {
     content: '';
     position: absolute;
-    right: -0.45rem;
     top: 0;
+    right: -0.7rem;
     bottom: 0;
-    width: 0.9rem;
+    width: 0.72rem;
     background: inherit;
-    clip-path: polygon(0 0, 100% 0, 50% 100%, 0 100%);
+    clip-path: polygon(0 0, 100% 0, 0 100%);
   }
-  .btn-primary.w-full::after {
-    display: none;
+  .btn-primary.w-full,
+  .btn-light.w-full {
+    width: calc(100% - 0.7rem);
   }
-  @media (max-width: 639px) {
-    .btn-primary::after {
-      display: none;
-    }
+  .btn-primary.btn-sm::after {
+    right: -0.55rem;
+    width: 0.57rem;
+  }
+  .btn-primary.btn-sm {
+    margin-right: 0.55rem;
+  }
+  /* Outline buttons carry a short angled accent on their leading edge. */
+  .btn-secondary:not(:has(> svg:first-child)),
+  .btn-outline-light:not(:has(> svg:first-child)) {
+    padding-left: 1.85rem;
+  }
+  .btn-secondary:not(:has(> svg:first-child))::before,
+  .btn-outline-light:not(:has(> svg:first-child))::before {
+    content: '';
+    position: absolute;
+    left: 0.65rem;
+    top: 50%;
+    width: 0.32rem;
+    height: 1rem;
+    transform: translateY(-50%) skewX(-24deg);
+    background: var(--color-green-600);
   }
   .btn-secondary {
-    @apply border-2 border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white;
+    @apply border-2 border-navy-800 bg-white text-navy-800 hover:bg-navy-800 hover:text-white;
   }
-  .btn-ghost-light {
-    @apply border-2 border-white/60 text-white hover:border-white hover:bg-white hover:text-navy-900;
+  .btn-light {
+    @apply bg-white text-navy-900 hover:bg-green-100;
   }
-  .link-arrow {
-    @apply inline-flex items-center gap-2 font-display font-bold text-navy-800 underline decoration-green-600 decoration-2 underline-offset-[6px] transition-colors hover:text-green-700;
+  .btn-outline-light {
+    @apply border-2 border-white/70 text-white hover:border-white hover:bg-white hover:text-navy-900;
   }
-  .on-dark .link-arrow {
-    @apply text-white hover:text-green-500;
+  .btn-sm {
+    @apply min-h-11 px-4 py-2 text-sm;
   }
 
-  /* Faint architectural grid used behind dark sections. */
+  .link {
+    @apply font-semibold text-navy-800 underline decoration-green-600 decoration-2 underline-offset-4 transition-colors hover:text-green-800;
+  }
+  .link-arrow {
+    @apply inline-flex items-center gap-2 font-display font-bold text-navy-800 underline decoration-green-600 decoration-2 underline-offset-[6px] transition-colors hover:text-green-800;
+  }
+  .on-dark .link-arrow,
+  .on-dark .link {
+    @apply text-white hover:text-green-400;
+  }
+
+  /* Architectural grid used only in the principal hero and select bands. */
   .grid-lines {
     background-image:
-      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
-    background-size: 64px 64px;
+      linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
   }
-  .grid-lines-ink {
-    background-image:
-      linear-gradient(to right, rgb(6 47 102 / 0.06) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(6 47 102 / 0.06) 1px, transparent 1px);
-    background-size: 48px 48px;
+
+  /* Large outlined division numeral, a signature of the division pages. */
+  .numeral {
+    font-family: var(--font-display);
+    font-weight: 800;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--color-green-600);
   }
 
   .slash {
     display: inline-block;
-    width: 0.55em;
+    width: 0.5em;
     height: 1em;
     background: var(--color-green-600);
     transform: skewX(-24deg);
   }
 
-  .prose-site p + p {
-    @apply mt-5;
+  .check-list li {
+    @apply relative pl-7;
+  }
+  .check-list li::before {
+    content: '';
+    position: absolute;
+    left: 0.15rem;
+    top: 0.6em;
+    width: 0.7rem;
+    height: 0.22rem;
+    background: var(--color-green-600);
+    transform: skewX(-24deg);
   }
 
   .field-label {
-    @apply mb-2 block font-display text-sm font-bold text-navy-900;
+    @apply mb-2 block font-display text-[0.95rem] font-bold text-navy-900;
+  }
+  .field-hint {
+    @apply mt-1.5 text-sm text-muted;
   }
   .field-input {
-    @apply block min-h-12 w-full border border-line bg-white px-4 py-3 text-base text-ink transition-colors placeholder:text-subtle hover:border-navy-600 focus:border-navy-700 focus:outline-3 focus:outline-offset-0 focus:outline-green-600/40;
+    @apply block min-h-12 w-full border border-field bg-white px-4 py-3 text-base text-ink transition-colors placeholder:text-muted/80 hover:border-navy-700 disabled:cursor-not-allowed disabled:bg-stone;
     border-radius: var(--radius-xs);
   }
+  .field-input:focus {
+    @apply border-navy-800 outline-3 outline-offset-0 outline-green-600;
+  }
   .field-input[aria-invalid='true'] {
-    @apply border-red-700 bg-red-50/40;
+    @apply border-2 border-red-700;
   }
   .field-error {
-    @apply mt-2 flex items-start gap-1.5 text-sm font-medium text-red-700;
+    @apply mt-2 flex items-start gap-1.5 text-sm font-semibold text-red-700;
+  }
+
+  .photo-credit {
+    @apply text-xs text-muted;
   }
 }
 

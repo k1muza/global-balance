@@ -5,10 +5,9 @@ export default [
   {
     ignores: [
       '.next/',
-      '.astro/',
-      'dist/',
       'node_modules/',
-      'public/_astro/',
+      'review-evidence/',
+      'remediation-evidence/',
       'playwright-report/',
       'test-results/',
       'screenshots/',
@@ -38,5 +37,9 @@ export default [
       },
     },
     rules: { 'no-console': 'error' },
+  },
+  {
+    files: ['scripts/**', 'next.config.ts'],
+    rules: { 'no-console': 'off' },
   },
 ];

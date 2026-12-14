@@ -1,14 +1,16 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const executablePath = process.env['CHROME_PATH'];
+const port = Number(process.env['PORT'] ?? 4321);
+const baseURL = process.env['BASE_URL'] ?? `http://localhost:${port}`;
 
 export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
-  workers: 2,
+  workers: 3,
   reporter: [['list']],
   use: {
-    baseURL: 'http://localhost:4321',
+    baseURL,
     ...(executablePath ? { launchOptions: { executablePath } } : {}),
   },
   projects: [
@@ -19,8 +21,8 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['Pixel 7'] } },
   ],
   webServer: {
-    command: 'npm run preview',
-    url: 'http://localhost:4321',
+    command: `npx next start --port ${port}`,
+    url: baseURL,
     reuseExistingServer: true,
   },
 });

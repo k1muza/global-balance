@@ -1,10 +1,10 @@
 import type { MetadataRoute } from 'next';
+import { absoluteUrl } from '../data/site';
 
 export default function robots(): MetadataRoute.Robots {
-  const siteUrl = process.env.PUBLIC_SITE_URL;
-
+  const sitemap = absoluteUrl('/sitemap.xml');
   return {
-    rules: { userAgent: '*', allow: '/', disallow: '/404' },
-    ...(siteUrl ? { sitemap: new URL('/sitemap.xml', siteUrl).toString() } : {}),
+    rules: { userAgent: '*', allow: '/' },
+    ...(sitemap ? { sitemap } : {}),
   };
 }
