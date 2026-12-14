@@ -1,0 +1,55 @@
+{
+  "email": "globalbalancein@gmail.com",
+  "companyName": "Global Balance Investments",
+  "whatsapp": null,
+  "formEndpoint": null,
+  "divisions": [
+    {
+      "slug": "hardware-industrial",
+      "name": "Hardware & Industrial Supplies",
+      "categories": [
+        "Power tools",
+        "Hand tools",
+        "Measuring tools",
+        "Workshop equipment & consumables",
+        "Fasteners & fittings",
+        "Electrical hardware",
+        "Plumbing hardware",
+        "Paint accessories",
+        "Welding equipment",
+        "Fabrication & mechanical tools",
+        "Mechanical spares",
+        "Industrial safety equipment",
+        "Gardening & DIY",
+        "Mixed or bulk order"
+      ]
+    },
+    {
+      "slug": "construction-engineering",
+      "name": "Construction & Engineering",
+      "categories": [
+        "Renovations & building maintenance",
+        "Construction support services",
+        "Project management",
+        "Planning & scheduling",
+        "Cost estimation & quantity surveying",
+        "Cost engineering & control",
+        "Engineering management & coordination",
+        "Health, safety & environment",
+        "Quality management",
+        "Project governance, audits & reviews",
+        "Construction & engineering consultancy"
+      ]
+    },
+    {
+      "slug": "technology-security",
+      "name": "Technology & Security Solutions",
+      "categories": [
+        "Software development",
+        "Computer applications",
+        "Computer security systems installation",
+        "Technology & computer systems consultancy"
+      ]
+    }
+  ]
+}

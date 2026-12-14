@@ -1,0 +1,344 @@
+{
+  "method": "Lighthouse mobile default simulated throttling; one cold sample per route",
+  "runs": [
+    {
+      "route": "home",
+      "url": "http://127.0.0.1:4338/",
+      "version": "12.8.2",
+      "score": 0.89,
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "audits": {
+        "first-contentful-paint": {
+          "value": 1524.1125000000002,
+          "display": "1.5 s"
+        },
+        "largest-contentful-paint": {
+          "value": 3431.575,
+          "display": "3.4 s"
+        },
+        "speed-index": {
+          "value": 1555.7998480805352,
+          "display": "1.6 s"
+        },
+        "total-blocking-time": {
+          "value": 175,
+          "display": "180 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "display": "0"
+        },
+        "interactive": {
+          "value": 3536.9456250000003,
+          "display": "3.5 s"
+        },
+        "total-byte-weight": {
+          "value": 566458,
+          "display": "Total size was 553 KiB"
+        },
+        "resource-summary": {
+          "items": [
+            {
+              "resourceType": "total",
+              "label": "Total",
+              "requestCount": 12,
+              "transferSize": 562593
+            },
+            {
+              "resourceType": "image",
+              "label": "Image",
+              "requestCount": 3,
+              "transferSize": 300328
+            },
+            {
+              "resourceType": "script",
+              "label": "Script",
+              "requestCount": 5,
+              "transferSize": 141832
+            },
+            {
+              "resourceType": "font",
+              "label": "Font",
+              "requestCount": 2,
+              "transferSize": 73500
+            },
+            {
+              "resourceType": "document",
+              "label": "Document",
+              "requestCount": 1,
+              "transferSize": 36061
+            },
+            {
+              "resourceType": "stylesheet",
+              "label": "Stylesheet",
+              "requestCount": 1,
+              "transferSize": 10872
+            },
+            {
+              "resourceType": "media",
+              "label": "Media",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "other",
+              "label": "Other",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "third-party",
+              "label": "Third-party",
+              "requestCount": 0,
+              "transferSize": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "route": "quote",
+      "url": "http://127.0.0.1:4338/request-quote",
+      "version": "12.8.2",
+      "score": 0.9,
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "audits": {
+        "first-contentful-paint": {
+          "value": 1525.9450500000003,
+          "display": "1.5 s"
+        },
+        "largest-contentful-paint": {
+          "value": 3003.2967000000003,
+          "display": "3.0 s"
+        },
+        "speed-index": {
+          "value": 1525.9450500000003,
+          "display": "1.5 s"
+        },
+        "total-blocking-time": {
+          "value": 213,
+          "display": "210 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.02971778625542675,
+          "display": "0.03"
+        },
+        "interactive": {
+          "value": 3010.796700000001,
+          "display": "3.0 s"
+        },
+        "total-byte-weight": {
+          "value": 314026,
+          "display": "Total size was 307 KiB"
+        },
+        "resource-summary": {
+          "items": [
+            {
+              "resourceType": "total",
+              "label": "Total",
+              "requestCount": 11,
+              "transferSize": 310161
+            },
+            {
+              "resourceType": "script",
+              "label": "Script",
+              "requestCount": 5,
+              "transferSize": 141832
+            },
+            {
+              "resourceType": "font",
+              "label": "Font",
+              "requestCount": 2,
+              "transferSize": 73500
+            },
+            {
+              "resourceType": "image",
+              "label": "Image",
+              "requestCount": 2,
+              "transferSize": 64246
+            },
+            {
+              "resourceType": "document",
+              "label": "Document",
+              "requestCount": 1,
+              "transferSize": 19711
+            },
+            {
+              "resourceType": "stylesheet",
+              "label": "Stylesheet",
+              "requestCount": 1,
+              "transferSize": 10872
+            },
+            {
+              "resourceType": "media",
+              "label": "Media",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "other",
+              "label": "Other",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "third-party",
+              "label": "Third-party",
+              "requestCount": 0,
+              "transferSize": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "route": "products",
+      "url": "http://127.0.0.1:4338/products",
+      "version": "12.8.2",
+      "score": 0.96,
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "audits": {
+        "first-contentful-paint": {
+          "value": 1512.21855,
+          "display": "1.5 s"
+        },
+        "largest-contentful-paint": {
+          "value": 2680.1457,
+          "display": "2.7 s"
+        },
+        "speed-index": {
+          "value": 1512.21855,
+          "display": "1.5 s"
+        },
+        "total-blocking-time": {
+          "value": 36,
+          "display": "40 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.00001519400171177802,
+          "display": "0"
+        },
+        "interactive": {
+          "value": 2762.6457,
+          "display": "2.8 s"
+        },
+        "total-byte-weight": {
+          "value": 281572,
+          "display": "Total size was 275 KiB"
+        },
+        "resource-summary": {
+          "items": [
+            {
+              "resourceType": "total",
+              "label": "Total",
+              "requestCount": 10,
+              "transferSize": 277707
+            },
+            {
+              "resourceType": "script",
+              "label": "Script",
+              "requestCount": 5,
+              "transferSize": 141832
+            },
+            {
+              "resourceType": "font",
+              "label": "Font",
+              "requestCount": 2,
+              "transferSize": 73500
+            },
+            {
+              "resourceType": "document",
+              "label": "Document",
+              "requestCount": 1,
+              "transferSize": 32319
+            },
+            {
+              "resourceType": "image",
+              "label": "Image",
+              "requestCount": 1,
+              "transferSize": 19184
+            },
+            {
+              "resourceType": "stylesheet",
+              "label": "Stylesheet",
+              "requestCount": 1,
+              "transferSize": 10872
+            },
+            {
+              "resourceType": "media",
+              "label": "Media",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "other",
+              "label": "Other",
+              "requestCount": 0,
+              "transferSize": 0
+            },
+            {
+              "resourceType": "third-party",
+              "label": "Third-party",
+              "requestCount": 0,
+              "transferSize": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

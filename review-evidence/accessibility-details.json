@@ -1,0 +1,74 @@
+{
+  "controls": [
+    {
+      "selector": "#q-name",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(217, 224, 233)",
+      "text": "rgb(24, 34, 48)",
+      "box": [
+        388,
+        50
+      ],
+      "borderAgainstFill": 1.33,
+      "textAgainstFill": 16.03
+    },
+    {
+      "selector": "#q-email",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(217, 224, 233)",
+      "text": "rgb(24, 34, 48)",
+      "box": [
+        388,
+        50
+      ],
+      "borderAgainstFill": 1.33,
+      "textAgainstFill": 16.03
+    },
+    {
+      "selector": "#q-details",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(217, 224, 233)",
+      "text": "rgb(24, 34, 48)",
+      "box": [
+        800,
+        208
+      ],
+      "borderAgainstFill": 1.33,
+      "textAgainstFill": 16.03
+    },
+    {
+      "selector": "#q-division",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(217, 224, 233)",
+      "text": "rgb(24, 34, 48)",
+      "box": [
+        388,
+        48
+      ],
+      "borderAgainstFill": 1.33,
+      "textAgainstFill": 16.03
+    },
+    {
+      "selector": "[data-submit]",
+      "background": "rgb(7, 122, 43)",
+      "border": "rgb(255, 255, 255)",
+      "text": "rgb(255, 255, 255)",
+      "box": [
+        290.25,
+        48
+      ],
+      "borderAgainstFill": 5.49,
+      "textAgainstFill": 5.49
+    }
+  ],
+  "mobile320": {
+    "overflow": 0,
+    "category": "Project management",
+    "errorFocus": true,
+    "summary": "Please correct the following:\n\nEnter your full name.\nEnter your email address.\nDescribe your requirements in at least 20 characters."
+  },
+  "motion": {
+    "duration": "1e-05s",
+    "scroll": "auto"
+  }
+}

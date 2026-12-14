@@ -1,0 +1,2575 @@
+{
+  "browser": "153.0.8010.12",
+  "observedBlockingMs": "sum of each task over 50 ms from FCP through the settled pre-interaction sample; a lab proxy, not Lighthouse TBT",
+  "profiles": {
+    "desktop-local": "1440x900, no shaping",
+    "mobile-constrained": "390x844 Pixel 7, 150 ms latency, 400/200 kbit/s, 4x CPU"
+  },
+  "runs": [
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 1,
+      "fcp": 372,
+      "lcp": 372,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+      "cls": 0.001,
+      "observedBlockingMs": 215,
+      "load": 765,
+      "requestCount": 13,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 308462,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          36
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          41
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          64
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          59
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          52
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          53
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          40
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+          71006,
+          41
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          82
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          82
+        ],
+        [
+          "/_astro/profile-reinforcement-mesh.Ci3TJ7fV_Z1szJ2C.webp",
+          171898,
+          293
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          281
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          48,
+          4921
+        ],
+        [
+          "pointerup",
+          48,
+          4921
+        ],
+        [
+          "click",
+          48,
+          4921
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 2,
+      "fcp": 404,
+      "lcp": 404,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+      "cls": 0.001,
+      "observedBlockingMs": 31,
+      "load": 411,
+      "requestCount": 13,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 308462,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          37
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          40
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          58
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          54
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          46
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          48
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          38
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+          71006,
+          40
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          69
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          70
+        ],
+        [
+          "/_astro/profile-reinforcement-mesh.Ci3TJ7fV_Z1szJ2C.webp",
+          171898,
+          309
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          308
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          40,
+          9046
+        ],
+        [
+          "pointerup",
+          40,
+          9046
+        ],
+        [
+          "click",
+          40,
+          9046
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 3,
+      "fcp": 456,
+      "lcp": 456,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 590,
+      "requestCount": 13,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 308462,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          50
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          63
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          89
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          86
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          74
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          76
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          61
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_1OVfLW.webp",
+          71006,
+          64
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          109
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          108
+        ],
+        [
+          "/_astro/profile-reinforcement-mesh.Ci3TJ7fV_Z1szJ2C.webp",
+          171898,
+          367
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          364
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          48,
+          4727
+        ],
+        [
+          "pointerup",
+          48,
+          4727
+        ],
+        [
+          "click",
+          48,
+          4727
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 1,
+      "fcp": 292,
+      "lcp": 292,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 8,
+      "load": 324,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 65558,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          40
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          43
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          75
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          70
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          51
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          41
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          55
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          81
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          83
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          237
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          40,
+          1667
+        ],
+        [
+          "pointerup",
+          40,
+          1667
+        ],
+        [
+          "click",
+          40,
+          1667
+        ],
+        [
+          "keydown",
+          48,
+          1674
+        ],
+        [
+          "keypress",
+          48,
+          1674
+        ],
+        [
+          "keyup",
+          40,
+          1674
+        ],
+        [
+          "keydown",
+          40,
+          1681
+        ],
+        [
+          "keypress",
+          40,
+          1681
+        ],
+        [
+          "keyup",
+          64,
+          1681
+        ],
+        [
+          "keydown",
+          56,
+          1688
+        ],
+        [
+          "keypress",
+          56,
+          1688
+        ],
+        [
+          "keyup",
+          48,
+          1688
+        ],
+        [
+          "keydown",
+          48,
+          1695
+        ],
+        [
+          "keypress",
+          48,
+          1695
+        ],
+        [
+          "keyup",
+          48,
+          1695
+        ],
+        [
+          "keydown",
+          48,
+          1702
+        ],
+        [
+          "keypress",
+          48,
+          1702
+        ],
+        [
+          "keyup",
+          40,
+          1702
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 2,
+      "fcp": 324,
+      "lcp": 324,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 416,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 65558,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          53
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          57
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          117
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          101
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          78
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          76
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          54
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          116
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          115
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          274
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          48,
+          1312
+        ],
+        [
+          "pointerup",
+          48,
+          1312
+        ],
+        [
+          "click",
+          48,
+          1312
+        ],
+        [
+          "keydown",
+          32,
+          1319
+        ],
+        [
+          "keypress",
+          32,
+          1319
+        ],
+        [
+          "keyup",
+          24,
+          1319
+        ],
+        [
+          "keydown",
+          24,
+          1326
+        ],
+        [
+          "keypress",
+          24,
+          1326
+        ],
+        [
+          "keyup",
+          24,
+          1326
+        ],
+        [
+          "keydown",
+          40,
+          1333
+        ],
+        [
+          "keypress",
+          40,
+          1333
+        ],
+        [
+          "keyup",
+          32,
+          1333
+        ],
+        [
+          "keydown",
+          32,
+          1340
+        ],
+        [
+          "keypress",
+          32,
+          1340
+        ],
+        [
+          "keyup",
+          32,
+          1340
+        ],
+        [
+          "keydown",
+          32,
+          1347
+        ],
+        [
+          "keypress",
+          32,
+          1347
+        ],
+        [
+          "keyup",
+          32,
+          1347
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 3,
+      "fcp": 148,
+      "lcp": 148,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 203,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 65558,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          27
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          30
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          41
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          44
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          35
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          36
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          29
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          51
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          52
+        ],
+        [
+          "/_astro/profile-structure-progress.CGHGjYRj_Z15wFk9.webp",
+          53608,
+          123
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          32,
+          9752
+        ],
+        [
+          "pointerup",
+          32,
+          9752
+        ],
+        [
+          "click",
+          32,
+          9752
+        ],
+        [
+          "keydown",
+          32,
+          9759
+        ],
+        [
+          "keypress",
+          32,
+          9759
+        ],
+        [
+          "keyup",
+          24,
+          9759
+        ],
+        [
+          "keydown",
+          24,
+          9766
+        ],
+        [
+          "keypress",
+          24,
+          9766
+        ],
+        [
+          "keyup",
+          24,
+          9766
+        ],
+        [
+          "keydown",
+          16,
+          9773
+        ],
+        [
+          "keypress",
+          16,
+          9773
+        ],
+        [
+          "keyup",
+          24,
+          9773
+        ],
+        [
+          "keydown",
+          24,
+          9780
+        ],
+        [
+          "keypress",
+          24,
+          9780
+        ],
+        [
+          "keyup",
+          16,
+          9780
+        ],
+        [
+          "keydown",
+          16,
+          9787
+        ],
+        [
+          "keypress",
+          16,
+          9787
+        ],
+        [
+          "keyup",
+          16,
+          9787
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 1,
+      "fcp": 112,
+      "lcp": 112,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 129,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 30690,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          21
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          22
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          34
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          25
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          27
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          33
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          21
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          37
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          43
+        ],
+        [
+          "/_astro/logo-full.CfzeLU3M_Z7KTSz.webp",
+          18740,
+          91
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          24,
+          7534
+        ],
+        [
+          "pointerup",
+          24,
+          7534
+        ],
+        [
+          "click",
+          24,
+          7534
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 2,
+      "fcp": 124,
+      "lcp": 124,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 131,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 30690,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          18
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          19
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          30
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          33
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          19
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          24
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          24
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          36
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          42
+        ],
+        [
+          "/_astro/logo-full.CfzeLU3M_Z7KTSz.webp",
+          18740,
+          92
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          24,
+          5981
+        ],
+        [
+          "pointerup",
+          24,
+          5981
+        ],
+        [
+          "click",
+          24,
+          5981
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 3,
+      "fcp": 104,
+      "lcp": 104,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 125,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 30690,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          18
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          19
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          32
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          23
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          29
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          18
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          22
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          35
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          40
+        ],
+        [
+          "/_astro/logo-full.CfzeLU3M_Z7KTSz.webp",
+          18740,
+          87
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          32,
+          9963
+        ],
+        [
+          "pointerup",
+          32,
+          9963
+        ],
+        [
+          "click",
+          32,
+          9963
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 1,
+      "fcp": 128,
+      "lcp": 128,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.006,
+      "observedBlockingMs": 0,
+      "load": 137,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 11950,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          19
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          21
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          34
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          34
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          27
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          27
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          20
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          34
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          35
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          24,
+          6284
+        ],
+        [
+          "pointerup",
+          24,
+          6284
+        ],
+        [
+          "click",
+          24,
+          6284
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 2,
+      "fcp": 128,
+      "lcp": 128,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.006,
+      "observedBlockingMs": 0,
+      "load": 142,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 11950,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          21
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          22
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          26
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          33
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          37
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          26
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          21
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          34
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          35
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          24,
+          364
+        ],
+        [
+          "pointerup",
+          24,
+          364
+        ],
+        [
+          "click",
+          24,
+          364
+        ]
+      ]
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 3,
+      "fcp": 132,
+      "lcp": 132,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0.006,
+      "observedBlockingMs": 0,
+      "load": 149,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 11950,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          23
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          24
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          29
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          37
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          40
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_xpJgL.webp",
+          11950,
+          22
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          30
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          41
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          41
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          24,
+          1798
+        ],
+        [
+          "pointerup",
+          24,
+          1798
+        ],
+        [
+          "click",
+          24,
+          1798
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 1,
+      "fcp": 2068,
+      "lcp": 8608,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+      "cls": 0,
+      "observedBlockingMs": 143,
+      "load": 8603,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 149416,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1623
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1175
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          7442
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          6158
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1025
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2650
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          5008
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+          116924,
+          8590
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          5728
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          7590
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          64,
+          8346
+        ],
+        [
+          "pointerup",
+          64,
+          8346
+        ],
+        [
+          "click",
+          64,
+          8346
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 2,
+      "fcp": 2064,
+      "lcp": 8596,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+      "cls": 0,
+      "observedBlockingMs": 134,
+      "load": 8587,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 149416,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1629
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1146
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          7446
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          6179
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1078
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2680
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          5045
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+          116924,
+          8579
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          5730
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          7597
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          64,
+          4418
+        ],
+        [
+          "pointerup",
+          64,
+          4418
+        ],
+        [
+          "click",
+          64,
+          4418
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 3,
+      "fcp": 2156,
+      "lcp": 8600,
+      "lcpTag": "IMG",
+      "lcpSource": "http://127.0.0.1:4338/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+      "cls": 0,
+      "observedBlockingMs": 135,
+      "load": 8592,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 35875,
+        "js": 141258,
+        "css": 10789,
+        "image": 149416,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1587
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1115
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          7449
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          6148
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1016
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2614
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          5014
+        ],
+        [
+          "/_astro/profile-survey-team.CT_CT2oG_ZE8hfP.webp",
+          116924,
+          8581
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          5649
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          7598
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          48,
+          3648
+        ],
+        [
+          "pointerup",
+          48,
+          3648
+        ],
+        [
+          "click",
+          48,
+          3648
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 1,
+      "fcp": 2464,
+      "lcp": 2464,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 206,
+      "load": 6443,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1622
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1122
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          6153
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1024
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5412
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2109
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4654
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4560
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          6001
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          56,
+          8436
+        ],
+        [
+          "pointerup",
+          56,
+          8436
+        ],
+        [
+          "click",
+          56,
+          8436
+        ],
+        [
+          "keydown",
+          40,
+          8443
+        ],
+        [
+          "keypress",
+          40,
+          8443
+        ],
+        [
+          "keyup",
+          24,
+          8443
+        ],
+        [
+          "keydown",
+          56,
+          8450
+        ],
+        [
+          "keypress",
+          56,
+          8450
+        ],
+        [
+          "keyup",
+          24,
+          8450
+        ],
+        [
+          "keydown",
+          40,
+          8457
+        ],
+        [
+          "keypress",
+          40,
+          8457
+        ],
+        [
+          "keyup",
+          16,
+          8457
+        ],
+        [
+          "keydown",
+          40,
+          8464
+        ],
+        [
+          "keypress",
+          40,
+          8464
+        ],
+        [
+          "keydown",
+          24,
+          8471
+        ],
+        [
+          "keypress",
+          24,
+          8471
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 2,
+      "fcp": 2272,
+      "lcp": 2272,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 211,
+      "load": 6447,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1685
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1148
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          6154
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5404
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1018
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2141
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4649
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4587
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          6002
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          96,
+          4474
+        ],
+        [
+          "pointerup",
+          96,
+          4474
+        ],
+        [
+          "click",
+          96,
+          4474
+        ],
+        [
+          "keydown",
+          64,
+          4481
+        ],
+        [
+          "keypress",
+          64,
+          4481
+        ],
+        [
+          "keyup",
+          40,
+          4481
+        ],
+        [
+          "keydown",
+          104,
+          4488
+        ],
+        [
+          "keypress",
+          104,
+          4488
+        ],
+        [
+          "keyup",
+          48,
+          4488
+        ],
+        [
+          "keydown",
+          80,
+          4495
+        ],
+        [
+          "keypress",
+          80,
+          4495
+        ],
+        [
+          "keyup",
+          32,
+          4495
+        ],
+        [
+          "keydown",
+          72,
+          4502
+        ],
+        [
+          "keypress",
+          72,
+          4502
+        ],
+        [
+          "keyup",
+          32,
+          4502
+        ],
+        [
+          "keydown",
+          56,
+          4509
+        ],
+        [
+          "keypress",
+          56,
+          4509
+        ],
+        [
+          "keyup",
+          24,
+          4509
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 3,
+      "fcp": 2964,
+      "lcp": 2964,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 304,
+      "load": 6647,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 32140,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1628
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1176
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          6149
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5425
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1026
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2168
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4629
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4586
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5999
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          72,
+          2294
+        ],
+        [
+          "pointerup",
+          72,
+          2294
+        ],
+        [
+          "click",
+          72,
+          2294
+        ],
+        [
+          "keydown",
+          32,
+          2301
+        ],
+        [
+          "keypress",
+          32,
+          2301
+        ],
+        [
+          "keyup",
+          24,
+          2301
+        ],
+        [
+          "keydown",
+          88,
+          2308
+        ],
+        [
+          "keypress",
+          88,
+          2308
+        ],
+        [
+          "keyup",
+          40,
+          2308
+        ],
+        [
+          "keydown",
+          48,
+          2315
+        ],
+        [
+          "keypress",
+          48,
+          2315
+        ],
+        [
+          "keyup",
+          16,
+          2315
+        ],
+        [
+          "keydown",
+          48,
+          2322
+        ],
+        [
+          "keypress",
+          48,
+          2322
+        ],
+        [
+          "keyup",
+          16,
+          2322
+        ],
+        [
+          "keydown",
+          16,
+          2329
+        ],
+        [
+          "keypress",
+          16,
+          2329
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 1,
+      "fcp": 2940,
+      "lcp": 2940,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 1555,
+      "load": 7604,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1595
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1169
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          5909
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5189
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1020
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          1987
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4382
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5701
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4534
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          240,
+          8562
+        ],
+        [
+          "pointerup",
+          240,
+          8562
+        ],
+        [
+          "click",
+          240,
+          8562
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 2,
+      "fcp": 3092,
+      "lcp": 3092,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 1447,
+      "load": 8169,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1702
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1252
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          5904
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5246
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1952
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2151
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          3771
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5700
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4531
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          264,
+          9989
+        ],
+        [
+          "pointerup",
+          264,
+          9989
+        ],
+        [
+          "click",
+          264,
+          9989
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 3,
+      "fcp": 2772,
+      "lcp": 2772,
+      "lcpTag": "P",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 614,
+      "load": 6665,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 19536,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1674
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1191
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          5943
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5299
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1983
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2342
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          3891
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5724
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4583
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          280,
+          7695
+        ],
+        [
+          "pointerup",
+          280,
+          7695
+        ],
+        [
+          "click",
+          280,
+          7695
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 1,
+      "fcp": 2720,
+      "lcp": 2720,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 933,
+      "load": 7130,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1551
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1192
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          6005
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5333
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1112
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2128
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4581
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4410
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5756
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          232,
+          9485
+        ],
+        [
+          "pointerup",
+          232,
+          9485
+        ],
+        [
+          "click",
+          232,
+          9485
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 2,
+      "fcp": 3012,
+      "lcp": 3012,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 877,
+      "load": 7158,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1619
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1166
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          6000
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5317
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          1018
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2133
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          4526
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4469
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5825
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          88,
+          9014
+        ],
+        [
+          "pointerup",
+          88,
+          9014
+        ],
+        [
+          "click",
+          88,
+          9014
+        ]
+      ]
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 3,
+      "fcp": 3116,
+      "lcp": 3116,
+      "lcpTag": "H1",
+      "lcpSource": null,
+      "cls": 0,
+      "observedBlockingMs": 737,
+      "load": 7115,
+      "requestCount": 10,
+      "transferredBytes": {
+        "html": 23928,
+        "js": 141258,
+        "css": 10789,
+        "image": 32492,
+        "font": 73500,
+        "other": 0
+      },
+      "assets": [
+        [
+          "/_next/static/chunks/0dh1kupdlz8nn.css",
+          10789,
+          1645
+        ],
+        [
+          "/_next/static/chunks/0uyl-6artxdov.js",
+          6290,
+          1238
+        ],
+        [
+          "/_next/static/chunks/0rv3z29efv-iz.js",
+          72558,
+          5997
+        ],
+        [
+          "/_next/static/chunks/3l6_9zknbrs9d.js",
+          51104,
+          5279
+        ],
+        [
+          "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          4465,
+          2014
+        ],
+        [
+          "/_next/static/chunks/2s0ydzlrv5oih.js",
+          6841,
+          2494
+        ],
+        [
+          "/_astro/logo-lockup.CbBa78Zb_Z2fBD3b.webp",
+          32492,
+          3936
+        ],
+        [
+          "/_next/static/media/manrope-latin-wght-normal.3mbsihvb8fg7z.woff2",
+          24832,
+          4531
+        ],
+        [
+          "/_next/static/media/inter-latin-wght-normal.420__ss3dhcn3.woff2",
+          48668,
+          5828
+        ]
+      ],
+      "eventTiming": [
+        [
+          "pointerdown",
+          224,
+          5792
+        ],
+        [
+          "pointerup",
+          224,
+          5792
+        ],
+        [
+          "click",
+          224,
+          5792
+        ]
+      ]
+    }
+  ]
+}

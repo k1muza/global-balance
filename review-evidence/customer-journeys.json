@@ -1,0 +1,44 @@
+{
+  "procurement": {
+    "route": "/request-quote",
+    "query": "?division=hardware-industrial&category=Welding%20equipment",
+    "division": "hardware-industrial",
+    "category": "Welding equipment",
+    "alternativePhone": 2
+  },
+  "contractor": {
+    "route": "/request-quote",
+    "query": "?division=hardware-industrial&category=Fasteners%20%26%20fittings",
+    "division": "hardware-industrial",
+    "category": "Fasteners & fittings",
+    "alternativePhone": 2
+  },
+  "renovation": {
+    "route": "/request-quote",
+    "query": "?division=construction-engineering&category=Renovations%20%26%20building%20maintenance",
+    "division": "construction-engineering",
+    "category": "Renovations & building maintenance",
+    "alternativePhone": 2
+  },
+  "software": {
+    "route": "/request-quote",
+    "query": "?division=technology-security",
+    "division": "technology-security",
+    "category": "",
+    "alternativePhone": 2
+  },
+  "security": {
+    "route": "/request-quote",
+    "query": "?division=technology-security",
+    "division": "technology-security",
+    "category": "Computer security systems installation",
+    "alternativePhone": 2
+  },
+  "domestic": {
+    "route": "/request-quote",
+    "query": "?division=hardware-industrial&category=Gardening%20%26%20DIY",
+    "division": "hardware-industrial",
+    "category": "Gardening & DIY",
+    "alternativePhone": 2
+  }
+}

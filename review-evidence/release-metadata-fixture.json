@@ -1,0 +1,115 @@
+{
+  "origin": "https://example.invalid",
+  "build": "Next production build with webpack in a temporary copy",
+  "routes": {
+    "index": {
+      "canonical": "https://example.invalid",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "about": {
+      "canonical": "https://example.invalid/about",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "contact": {
+      "canonical": "https://example.invalid/contact",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "experience": {
+      "canonical": "https://example.invalid/experience",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "privacy": {
+      "canonical": "https://example.invalid/privacy",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "products": {
+      "canonical": "https://example.invalid/products",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "request-quote": {
+      "canonical": "https://example.invalid/request-quote",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "solutions": {
+      "canonical": "https://example.invalid/solutions",
+      "ogImage": "https://example.invalid/og-image.jpg"
+    },
+    "solutions/hardware-industrial": {
+      "canonical": "https://example.invalid/solutions/hardware-industrial",
+      "ogImage": "https://example.invalid/og-image.jpg",
+      "breadcrumb": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solutions"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hardware & Industrial Supplies"
+        }
+      ]
+    },
+    "solutions/construction-engineering": {
+      "canonical": "https://example.invalid/solutions/construction-engineering",
+      "ogImage": "https://example.invalid/og-image.jpg",
+      "breadcrumb": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solutions"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Construction & Engineering"
+        }
+      ]
+    },
+    "solutions/technology-security": {
+      "canonical": "https://example.invalid/solutions/technology-security",
+      "ogImage": "https://example.invalid/og-image.jpg",
+      "breadcrumb": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solutions"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Technology & Security Solutions"
+        }
+      ]
+    }
+  },
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /404\n\nSitemap: https://example.invalid/sitemap.xml\n",
+  "sitemap": [
+    "https://example.invalid/",
+    "https://example.invalid/about",
+    "https://example.invalid/contact",
+    "https://example.invalid/experience",
+    "https://example.invalid/privacy",
+    "https://example.invalid/products",
+    "https://example.invalid/request-quote",
+    "https://example.invalid/solutions",
+    "https://example.invalid/solutions/hardware-industrial",
+    "https://example.invalid/solutions/construction-engineering",
+    "https://example.invalid/solutions/technology-security"
+  ]
+}

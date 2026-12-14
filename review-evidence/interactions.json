@@ -1,0 +1,506 @@
+{
+  "desktopNav": {
+    "expanded": "true",
+    "current": 1,
+    "breadcrumb": "Home\nSolutions\nTechnology & Security Solutions",
+    "axe": [],
+    "escape": {
+      "text": "Solutions",
+      "id": "",
+      "insideMenu": false,
+      "y": 54,
+      "visibleAtCentre": true
+    },
+    "outside": "false",
+    "breadcrumbDestination": "/solutions"
+  },
+  "contact": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "+263 783 732 330",
+      "tel:+263783732330"
+    ],
+    [
+      "+263 712 157 783",
+      "tel:+263712157783"
+    ],
+    [
+      "globalbalancein@gmail.com",
+      "mailto:globalbalancein@gmail.com"
+    ],
+    [
+      "Get directions (opens Google Maps in a new tab)",
+      "https://www.google.com/maps/search/?api=1&query=Newcern%20Park%2C%20Waterfalls%2C%20Harare%2C%20Zimbabwe"
+    ],
+    [
+      "01 — Supply Hardware & Industrial Supplies",
+      "/request-quote?division=hardware-industrial"
+    ],
+    [
+      "02 — Build Construction & Engineering",
+      "/request-quote?division=construction-engineering"
+    ],
+    [
+      "03 — Innovate Technology & Security Solutions",
+      "/request-quote?division=technology-security"
+    ],
+    [
+      "General enquiry",
+      "/request-quote"
+    ]
+  ],
+  "directionsIntercepted": "https://www.google.com/maps/search/?api=1&query=Newcern%20Park%2C%20Waterfalls%2C%20Harare%2C%20Zimbabwe",
+  "catalogue": {
+    "deepLink": [
+      "\n                  Welding equipment\n                ",
+      "\n                  Fabrication tools\n                ",
+      "\n                  Mechanical tools\n                ",
+      "\n                  Mechanical spares\n                ",
+      "\n                  Industrial safety equipment\n                "
+    ],
+    "search": {
+      "welding": [
+        "\n                  Welding equipment\n                "
+      ],
+      "power tools": [
+        "\n                  Power tools\n                "
+      ],
+      "grind": [
+        "\n                  Power tools\n                ",
+        "\n                  Consumables\n                "
+      ],
+      "FASTENERS": [
+        "\n                  Fasteners\n                "
+      ],
+      "angle grinder": [
+        "\n                  Power tools\n                "
+      ],
+      "grinder angle": [],
+      "PPE": [],
+      "zzzz-unknown": []
+    },
+    "reset": {
+      "url": "http://127.0.0.1:4338/products?category=industrial-workshop",
+      "search": "",
+      "count": 20,
+      "focus": {
+        "text": "",
+        "id": "catalogue-search",
+        "insideMenu": false,
+        "y": 194,
+        "visibleAtCentre": true
+      }
+    },
+    "reloadCount": 5,
+    "categoryPresets": [
+      {
+        "label": null,
+        "requested": "Power tools",
+        "division": "hardware-industrial",
+        "category": "Power tools",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Hand tools",
+        "division": "hardware-industrial",
+        "category": "Hand tools",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Measuring tools",
+        "division": "hardware-industrial",
+        "category": "Measuring tools",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Workshop equipment & consumables",
+        "division": "hardware-industrial",
+        "category": "Workshop equipment & consumables",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Workshop equipment & consumables",
+        "division": "hardware-industrial",
+        "category": "Workshop equipment & consumables",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Fasteners & fittings",
+        "division": "hardware-industrial",
+        "category": "Fasteners & fittings",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Fasteners & fittings",
+        "division": "hardware-industrial",
+        "category": "Fasteners & fittings",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Fasteners & fittings",
+        "division": "hardware-industrial",
+        "category": "Fasteners & fittings",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Electrical hardware",
+        "division": "hardware-industrial",
+        "category": "Electrical hardware",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Plumbing hardware",
+        "division": "hardware-industrial",
+        "category": "Plumbing hardware",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Paint accessories",
+        "division": "hardware-industrial",
+        "category": "Paint accessories",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Welding equipment",
+        "division": "hardware-industrial",
+        "category": "Welding equipment",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Fabrication & mechanical tools",
+        "division": "hardware-industrial",
+        "category": "Fabrication & mechanical tools",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Fabrication & mechanical tools",
+        "division": "hardware-industrial",
+        "category": "Fabrication & mechanical tools",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Mechanical spares",
+        "division": "hardware-industrial",
+        "category": "Mechanical spares",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Industrial safety equipment",
+        "division": "hardware-industrial",
+        "category": "Industrial safety equipment",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Gardening & DIY",
+        "division": "hardware-industrial",
+        "category": "Gardening & DIY",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Gardening & DIY",
+        "division": "hardware-industrial",
+        "category": "Gardening & DIY",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Electrical hardware",
+        "division": "hardware-industrial",
+        "category": "Electrical hardware",
+        "inStandardList": true
+      },
+      {
+        "label": null,
+        "requested": "Gardening & DIY",
+        "division": "hardware-industrial",
+        "category": "Gardening & DIY",
+        "inStandardList": true
+      }
+    ]
+  },
+  "mobileOpen": {
+    "expanded": "true",
+    "axe": [],
+    "tabs": [
+      {
+        "text": "Home",
+        "id": "",
+        "insideMenu": true,
+        "y": 97,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "About",
+        "id": "",
+        "insideMenu": true,
+        "y": 154,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Solutions",
+        "id": "",
+        "insideMenu": true,
+        "y": 211,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "01 Hardware & Industrial Supplies",
+        "id": "",
+        "insideMenu": true,
+        "y": 267,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "02 Construction & Engineering",
+        "id": "",
+        "insideMenu": true,
+        "y": 315,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "03 Technology & Security Solutions",
+        "id": "",
+        "insideMenu": true,
+        "y": 363,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Products",
+        "id": "",
+        "insideMenu": true,
+        "y": 424,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Experience",
+        "id": "",
+        "insideMenu": true,
+        "y": 481,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Contact",
+        "id": "",
+        "insideMenu": true,
+        "y": 538,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Request a Quote",
+        "id": "",
+        "insideMenu": true,
+        "y": 627,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "+263 783 732 330",
+        "id": "",
+        "insideMenu": true,
+        "y": 707,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "+263 712 157 783",
+        "id": "",
+        "insideMenu": true,
+        "y": 759,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "globalbalancein@gmail.com",
+        "id": "",
+        "insideMenu": true,
+        "y": 800,
+        "visibleAtCentre": true
+      },
+      {
+        "text": "Request a Quote",
+        "id": "",
+        "insideMenu": false,
+        "y": 446,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Explore Our Solutions",
+        "id": "",
+        "insideMenu": false,
+        "y": 510,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "01 — Supply Hardware & Industrial Supplies",
+        "id": "",
+        "insideMenu": false,
+        "y": 618,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "02 — Build Construction & Engineering",
+        "id": "",
+        "insideMenu": false,
+        "y": 703,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "03 — Innovate Technology & Security Solutions",
+        "id": "",
+        "insideMenu": false,
+        "y": 759,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Hardware & Industrial Supplies",
+        "id": "",
+        "insideMenu": false,
+        "y": 438,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Explore Hardware & Industrial",
+        "id": "",
+        "insideMenu": false,
+        "y": 794,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Construction & Engineering",
+        "id": "",
+        "insideMenu": false,
+        "y": 437,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Explore Construction & Engineering",
+        "id": "",
+        "insideMenu": false,
+        "y": 796,
+        "visibleAtCentre": false
+      },
+      {
+        "text": "Technology & Security Solutions",
+        "id": "",
+        "insideMenu": false,
+        "y": 438,
+        "visibleAtCentre": false
+      }
+    ]
+  },
+  "mobileEscape": {
+    "focus": {
+      "text": "Open menu",
+      "id": "",
+      "insideMenu": false,
+      "y": 12,
+      "visibleAtCentre": true
+    },
+    "expanded": "false"
+  },
+  "mobileNavigation": {
+    "path": "/products",
+    "expanded": "false",
+    "current": "\n            Products\n          "
+  },
+  "mobileBack": {
+    "path": "/",
+    "expanded": "false"
+  },
+  "mobileForward": {
+    "path": "/products",
+    "expanded": "false"
+  },
+  "quote": {
+    "errorFocus": {
+      "text": "Please correct the following: Enter your full name.Enter your email address.Describe your requiremen",
+      "id": "",
+      "insideMenu": false,
+      "y": 428,
+      "visibleAtCentre": true
+    },
+    "invalid": [
+      "q-name",
+      "q-email",
+      "q-details"
+    ],
+    "errorText": "Please correct the following:\n\nEnter your full name.\nEnter your email address.\nDescribe your requirements in at least 20 characters.",
+    "errorAxe": [],
+    "errorLinkFocus": {
+      "text": "",
+      "id": "q-name",
+      "insideMenu": false,
+      "y": 680,
+      "visibleAtCentre": true
+    },
+    "shortEnquiry": {
+      "detail": "Describe your requirements in at least 20 characters.",
+      "email": "Enter a valid email address, like name@example.com.",
+      "phone": "false"
+    },
+    "badPhone": "Enter a valid telephone number, using digits and an optional +.",
+    "readyAfterFirstCorrectedClick": false,
+    "draft": {
+      "sameRoute": "http://127.0.0.1:4338/request-quote?division=technology-security&category=Software%20development",
+      "resultText": "Your email application should now be open with this enquiry. It has not been sent yet: please review it and press Send.",
+      "mailto": "mailto:globalbalancein@gmail.com?subject=Quotation%20request%3A%20Software%20development&body=Hello%20Global%20Balance%20Investments%2C%0A%0AI%20would%20like%20to%20request%20a%20quotation.%0A%0AName%3A%20Example%20Reviewer%0AEmail%3A%20reviewer%40example.test%0ATelephone%3A%20%2B263%20(77)%20000-0000%0ADivision%3A%20Technology%20%26%20Security%20Solutions%0ACategory%3A%20Software%20development%0A%0ARequirements%3A%0AExample%20only%3A%20quotation%20for%20a%20stock-tracking%20application.%0A%0AKind%20regards%2C%0AExample%20Reviewer",
+      "preview": "Subject: Quotation request: Software development\n\nHello Global Balance Investments,\n\nI would like to request a quotation.\n\nName: Example Reviewer\nEmail: reviewer@example.test\nTelephone: +263 (77) 000-0000\nDivision: Technology & Security Solutions\nCategory: Software development\n\nRequirements:\nExample only: quotation for a stock-tracking application.\n\nKind regards,\nExample Reviewer",
+      "resultFocus": {
+        "text": "Your enquiry is ready Your email application should now be open with this enquiry. It has not been s",
+        "id": "",
+        "insideMenu": false,
+        "y": 242,
+        "visibleAtCentre": true
+      },
+      "resultAxe": []
+    },
+    "clipboardDenied": {
+      "label": "Select the text above to copy",
+      "focus": {
+        "text": "",
+        "id": "q-preview",
+        "insideMenu": false,
+        "y": 400,
+        "visibleAtCentre": true
+      },
+      "selected": 382
+    },
+    "switch": {
+      "category": "",
+      "trackableOptions": 13,
+      "oldResultStillVisible": true
+    },
+    "noJs": {
+      "requestMethod": "GET",
+      "pathname": "/request-quote",
+      "queryKeys": [
+        "name",
+        "company",
+        "email",
+        "phone",
+        "division",
+        "details"
+      ],
+      "detailsInUrl": true,
+      "responseUrl": "http://127.0.0.1:4338/request-quote?name=Example+Reviewer&company=&email=reviewer%40example.test&phone=&division=&details=Synthetic+audit+data+only%2C+no+business+enquiry."
+    }
+  },
+  "console": []
+}

@@ -1,15 +1,42 @@
 import js from '@eslint/js';
 import tseslint from 'typescript-eslint';
-import astro from 'eslint-plugin-astro';
 
 export default [
-  { ignores: ['dist/', '.astro/', 'node_modules/', 'playwright-report/', 'test-results/'] },
+  {
+    ignores: [
+      '.next/',
+      '.astro/',
+      'dist/',
+      'node_modules/',
+      'public/_astro/',
+      'playwright-report/',
+      'test-results/',
+      'screenshots/',
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
-  ...astro.configs.recommended,
   {
-    files: ['**/*.{js,mjs,ts,astro}'],
-    languageOptions: { globals: { window: 'readonly', document: 'readonly', navigator: 'readonly', URLSearchParams: 'readonly', HTMLElement: 'readonly', process: 'readonly', console: 'readonly', setTimeout: 'readonly' } },
+    files: ['**/*.{js,mjs,ts,tsx}'],
+    languageOptions: {
+      globals: {
+        window: 'readonly',
+        document: 'readonly',
+        navigator: 'readonly',
+        Node: 'readonly',
+        Event: 'readonly',
+        FocusEvent: 'readonly',
+        MouseEvent: 'readonly',
+        KeyboardEvent: 'readonly',
+        MediaQueryListEvent: 'readonly',
+        URL: 'readonly',
+        URLSearchParams: 'readonly',
+        HTMLElement: 'readonly',
+        process: 'readonly',
+        console: 'readonly',
+        setTimeout: 'readonly',
+      },
+    },
     rules: { 'no-console': 'error' },
   },
 ];

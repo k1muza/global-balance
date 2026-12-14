@@ -22,9 +22,9 @@ const routes = routesArg.length
     ];
 const widths = (process.env.WIDTHS || '1440,390').split(',').map(Number);
 mkdirSync(out, { recursive: true });
-const browser = await chromium.launch({
-  executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome',
-});
+const browser = await chromium.launch(
+  process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {},
+);
 for (const w of widths) {
   const page = await browser.newPage({ viewport: { width: w, height: w < 600 ? 844 : 900 } });
   for (const r of routes) {

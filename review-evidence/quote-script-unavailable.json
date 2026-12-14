@@ -1,0 +1,12 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:4338/request-quote?name=Synthetic+Reviewer&company=&email=reviewer%40example.test&phone=0770000000&division=&details=Synthetic+requirements+used+for+local+review+only.",
+  "urlIncludesSyntheticFields": [
+    "name",
+    "company",
+    "email",
+    "phone",
+    "division",
+    "details"
+  ]
+}
