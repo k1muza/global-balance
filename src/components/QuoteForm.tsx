@@ -212,6 +212,19 @@ function QuoteFields({ values, errors, disabled = false, onChange }: FieldsProps
 }
 
 /**
+ * Rendered by the page outside the Suspense boundary, so it paints with the
+ * initial HTML in both states (and is not a late LCP candidate).
+ */
+export function QuoteFormNote() {
+  return (
+    <p id="quote-form-note" className="mb-6 text-[0.95rem] text-muted">
+      All fields are optional except your name and requirements. This form prepares an email on your
+      device; nothing is sent until you send it from your email.
+    </p>
+  );
+}
+
+/**
  * Server-rendered placeholder. It contains no <form> element and every
  * control is disabled, so nothing typed can be submitted before the
  * interactive form is ready, or at all if scripts fail.
@@ -329,11 +342,6 @@ export function QuoteForm() {
 
   return (
     <form noValidate onSubmit={onSubmit} data-quote-form="ready" aria-describedby="quote-form-note">
-      <p id="quote-form-note" className="mb-6 text-[0.95rem] text-muted">
-        All fields are optional except your name and requirements. This form prepares an email on
-        your device; nothing is sent until you send it from your email.
-      </p>
-
       {summary.length > 0 && (
         <div
           ref={summaryRef}

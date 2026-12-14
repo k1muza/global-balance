@@ -1,7 +1,7 @@
 import { Suspense } from 'react';
 import { Breadcrumbs } from '../../components/Blocks';
 import { Icon } from '../../components/Icon';
-import { QuoteForm, QuoteFormFallback } from '../../components/QuoteForm';
+import { QuoteForm, QuoteFormFallback, QuoteFormNote } from '../../components/QuoteForm';
 import { SiteLink } from '../../components/SiteLink';
 import { altPhone, company, primaryPhone } from '../../data/site';
 import { PageSchema, pageMetadata } from '../../lib/seo';
@@ -57,6 +57,7 @@ export default function RequestQuotePage() {
       <section className="section-tight bg-white">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-8">
+            <QuoteFormNote />
             <Suspense fallback={<QuoteFormFallback />}>
               <QuoteForm />
             </Suspense>

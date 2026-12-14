@@ -7,20 +7,13 @@ import { SITE_NAME } from '../data/routes';
 import { siteUrl } from '../data/site';
 import '../styles/global.css';
 
-// Latin-subset variable fonts, self-hosted and preloaded. Text renders
-// immediately in a metric-matched fallback while they load.
+// One Latin-subset variable font, self-hosted and preloaded, for headings,
+// buttons and navigation. Body text uses the device's system UI font, so it
+// renders at once and costs no download.
 const manrope = localFont({
   src: '../../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2',
   variable: '--font-manrope',
   weight: '200 800',
-  display: 'swap',
-  adjustFontFallback: 'Arial',
-});
-
-const inter = localFont({
-  src: '../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2',
-  variable: '--font-inter',
-  weight: '100 900',
   display: 'swap',
   adjustFontFallback: 'Arial',
 });
@@ -46,7 +39,7 @@ export const viewport: Viewport = { themeColor: '#04244f' };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en-GB" className={`${manrope.variable} ${inter.variable}`}>
+    <html lang="en-GB" className={manrope.variable}>
       <body className="flex min-h-screen flex-col">
         <a
           href="#main"

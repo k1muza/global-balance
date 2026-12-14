@@ -1,7 +1,10 @@
 import type { NextConfig } from 'next';
+import { PHASE_PRODUCTION_BUILD } from 'next/constants';
 
-const site = process.env.PUBLIC_SITE_URL;
-if (process.env.NODE_ENV === 'production' && !site) {
+// The origin is baked into the static pages at build time, so only the
+// build needs it; `next start` serves whatever the build produced.
+function warnIfOriginMissing(phase: string) {
+  if (phase !== PHASE_PRODUCTION_BUILD || process.env.PUBLIC_SITE_URL) return;
   console.warn(
     '\n[global-balance] PUBLIC_SITE_URL is not set: canonical URLs, social images and the sitemap are disabled.\n' +
       'Set it to the verified HTTPS origin for the release build, e.g. PUBLIC_SITE_URL=https://www.example.co.zw\n',
@@ -12,7 +15,10 @@ const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
-  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), interest-cohort=()' },
+  {
+    key: 'Permissions-Policy',
+    value: 'camera=(), microphone=(), geolocation=(), interest-cohort=()',
+  },
 ];
 
 const nextConfig: NextConfig = {
@@ -36,4 +42,7 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default function config(phase: string): NextConfig {
+  warnIfOriginMissing(phase);
+  return nextConfig;
+}

@@ -126,7 +126,7 @@ export default function HomePage() {
                 sizes="(min-width: 1024px) 22vw, 33vw"
               />
               <HeroTile
-                photo={photos.surveyTeam}
+                photo={photos.masonryWorks}
                 label="Build"
                 className="aspect-[3/4] lg:aspect-[4/3.4]"
                 sizes="(min-width: 1024px) 22vw, 33vw"

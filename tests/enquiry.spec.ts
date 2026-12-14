@@ -116,7 +116,12 @@ test.describe('product catalogue', () => {
 
 test.describe('quotation form safety (GBI-001)', () => {
   test('with JavaScript disabled, nothing typed can be submitted', async ({ browser }) => {
-    const context = await browser.newContext({ javaScriptEnabled: false });
+    // Tall viewport: forced clicks must not scroll a field under the sticky
+    // header and hit a header link instead.
+    const context = await browser.newContext({
+      javaScriptEnabled: false,
+      viewport: { width: 1280, height: 2400 },
+    });
     const page = await context.newPage();
     const leaks = recordRequests(page);
     await page.goto('/request-quote');
@@ -266,23 +271,36 @@ test.describe('quotation form behaviour (GBI-005)', () => {
     await expect(page.locator('#q-preview')).toBeFocused();
   });
 
-  test('field boundaries reach 3:1 contrast against white', async ({ page }) => {
-    const ratio = await page.locator('#q-name').evaluate((el) => {
-      const parse = (c: string) =>
-        c
-          .match(/\d+(\.\d+)?/g)!
-          .slice(0, 3)
-          .map(Number);
-      const lum = ([r, g, b]: number[]) =>
-        [r!, g!, b!]
-          .map((v) => v / 255)
-          .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
-          .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i]!, 0);
-      const border = lum(parse(getComputedStyle(el).borderTopColor));
-      const bg = lum(parse(getComputedStyle(document.body).backgroundColor));
-      return (Math.max(border, bg) + 0.05) / (Math.min(border, bg) + 0.05);
-    });
-    expect(ratio).toBeGreaterThanOrEqual(3);
+  test('field boundaries reach 3:1 contrast in normal, focused and invalid states', async ({
+    page,
+  }) => {
+    // Canvas normalises any CSS colour (including Tailwind's oklch values) to sRGB.
+    const contrast = (property: 'borderTopColor' | 'outlineColor') =>
+      page.locator('#q-name').evaluate((el, prop) => {
+        const rgb = (colour: string) => {
+          const ctx = document.createElement('canvas').getContext('2d')!;
+          ctx.fillStyle = colour;
+          ctx.fillRect(0, 0, 1, 1);
+          return [...ctx.getImageData(0, 0, 1, 1).data].slice(0, 3);
+        };
+        const lum = (c: number[]) =>
+          c
+            .map((v) => v / 255)
+            .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+            .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i]!, 0);
+        const fg = lum(rgb(getComputedStyle(el)[prop]));
+        const bg = lum(rgb(getComputedStyle(document.body).backgroundColor));
+        return (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05);
+      }, property);
+
+    expect(await contrast('borderTopColor'), 'normal border').toBeGreaterThanOrEqual(3);
+    await page.locator('#q-name').focus();
+    expect(await contrast('outlineColor'), 'focus outline').toBeGreaterThanOrEqual(3);
+    expect(await contrast('borderTopColor'), 'focused border').toBeGreaterThanOrEqual(3);
+    await page.getByRole('button', { name: 'Prepare email draft' }).click();
+    await expect(page.locator('#q-name')).toHaveAttribute('aria-invalid', 'true');
+    await page.locator('#q-email').focus();
+    expect(await contrast('borderTopColor'), 'invalid border').toBeGreaterThanOrEqual(3);
   });
 });
 
