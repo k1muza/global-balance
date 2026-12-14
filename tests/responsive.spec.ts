@@ -30,6 +30,35 @@ test.describe('no horizontal overflow', () => {
     });
   }
 
+  // The slanted tip of primary buttons sits outside the box; it must stay
+  // inside the 20px page gutter (regression: w-full buttons spilled over).
+  for (const width of [320, 390]) {
+    test(`slanted button tips stay inside the content column at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      const tipsPastGutter = () =>
+        page.evaluate(() =>
+          [...document.querySelectorAll<HTMLElement>('.btn-primary, .btn-light')]
+            .filter((el) => el.offsetParent !== null)
+            .map((el) => {
+              const tip = parseFloat(getComputedStyle(el, '::after').width) || 0;
+              return {
+                text: el.textContent?.trim(),
+                right: el.getBoundingClientRect().right + tip,
+              };
+            })
+            .filter((b) => b.right > window.innerWidth - 19)
+            .map((b) => `${b.text} (${Math.round(b.right)}px)`),
+        );
+      for (const route of routes) {
+        await page.goto(route);
+        expect(await tipsPastGutter(), route).toEqual([]);
+      }
+      await page.goto('/');
+      await page.getByRole('button', { name: 'Open menu' }).click();
+      expect(await tipsPastGutter(), 'mobile menu').toEqual([]);
+    });
+  }
+
   test('touch targets on mobile navigation are at least 44px', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 800 });
     await page.goto('/');

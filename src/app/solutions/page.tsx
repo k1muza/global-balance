@@ -9,7 +9,7 @@ export const metadata = pageMetadata('solutions');
 
 const divisionPhotos = {
   'hardware-industrial': photos.toolWall,
-  'construction-engineering': photos.siteCoordination,
+  'construction-engineering': photos.structureProgress,
   'technology-security': photos.softwarePlanning,
 } as const;
 

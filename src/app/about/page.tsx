@@ -26,7 +26,7 @@ export default function AboutPage() {
         page="about"
         eyebrow="About us"
         title={`A Harare business established in ${company.foundingYear}`}
-        photo={photos.harareCity}
+        photo={photos.surveyTeam}
       >
         <p>
           {company.legalName} began by supplying tools, hardware and construction materials. Today,

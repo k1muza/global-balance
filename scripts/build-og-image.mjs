@@ -5,7 +5,10 @@
 import { Buffer } from 'node:buffer';
 import sharp from 'sharp';
 
-const logo = await sharp('src/assets/brand/logo-lockup.png').resize({ width: 540 }).png().toBuffer();
+const logo = await sharp('src/assets/brand/logo-lockup.png')
+  .resize({ width: 540 })
+  .png()
+  .toBuffer();
 const W = 1200;
 const H = 630;
 

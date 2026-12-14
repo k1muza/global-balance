@@ -1,6 +1,7 @@
 import {
   EnquiryBand,
   PageIntro,
+  Photo,
   RelatedDivisions,
   SectionHeading,
 } from '../../../components/Blocks';
@@ -80,6 +81,13 @@ const services: Service[] = [
   },
 ];
 
+const sitePhotos = [
+  photos.craneScaffold,
+  photos.reinforcementMesh,
+  photos.masonryWorks,
+  photos.surveyTeam,
+];
+
 const clients = [
   ['Property owners and developers', 'Planning, cost control and site coordination.'],
   ['Institutions and NGOs', 'Renovations, maintenance and minor works.'],
@@ -113,7 +121,7 @@ export default function ConstructionPage() {
         numeral="02"
         eyebrow="Build"
         title="Renovations, construction support and project management in Harare"
-        photo={photos.siteCoordination}
+        photo={photos.siteSlabPour}
         actions={
           <>
             <SiteLink
@@ -195,6 +203,36 @@ export default function ConstructionPage() {
             that project. We do not claim professional registrations or accreditations on their
             behalf.
           </p>
+        </div>
+      </section>
+
+      <section className="section bg-navy-950 text-white" aria-labelledby="on-site-title">
+        <div className="container-site">
+          <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="eyebrow text-green-400">On site</p>
+              <h2 id="on-site-title" className="h-section mt-3 text-white">
+                Building work from our company profile
+              </h2>
+            </div>
+            <p className="text-navy-100 lg:col-span-5">
+              Scaffolding, reinforcement, formwork and setting out: the site stages where planning,
+              coordination and the right materials matter most.
+            </p>
+          </div>
+          <ul className="mt-10 grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
+            {sitePhotos.map((photo) => (
+              <li key={photo.alt} className="relative">
+                <Photo
+                  photo={photo}
+                  sizes="(min-width: 1280px) 300px, (min-width: 1024px) 23vw, 50vw"
+                  aspect="aspect-[4/5]"
+                  showCredit={false}
+                />
+              </li>
+            ))}
+          </ul>
+          <p className="photo-credit mt-3 text-navy-200">Photos: Global Balance Investments</p>
         </div>
       </section>
 

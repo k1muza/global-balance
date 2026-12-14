@@ -146,9 +146,13 @@
     background: inherit;
     clip-path: polygon(0 0, 100% 0, 0 100%);
   }
-  .btn-primary.w-full,
-  .btn-light.w-full {
-    width: calc(100% - 0.7rem);
+  /* max-width, not width: the w-full utility layer would override width. */
+  .btn-primary,
+  .btn-light {
+    max-width: calc(100% - 0.7rem);
+  }
+  .btn-primary.btn-sm {
+    max-width: calc(100% - 0.55rem);
   }
   .btn-primary.btn-sm::after {
     right: -0.55rem;

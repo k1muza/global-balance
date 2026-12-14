@@ -18,7 +18,9 @@ function recordRequests(page: Page) {
     requests.filter((r) => {
       const haystack = `${r.url()} ${r.postData() ?? ''}`;
       return Object.values(SYNTHETIC).some((value) =>
-        [value, encodeURIComponent(value), value.replaceAll(' ', '+')].some((v) => haystack.includes(v)),
+        [value, encodeURIComponent(value), value.replaceAll(' ', '+')].some((v) =>
+          haystack.includes(v),
+        ),
       );
     });
 }
@@ -33,7 +35,9 @@ test.describe('product catalogue', () => {
     expect(searchBox!.y).toBeLessThan(firstFilter!.y);
     // Every filter is fully inside the viewport without horizontal scrolling.
     const width = page.viewportSize()!.width;
-    for (const box of await page.locator('fieldset button').evaluateAll((bs) => bs.map((b) => b.getBoundingClientRect().right))) {
+    for (const box of await page
+      .locator('fieldset button')
+      .evaluateAll((bs) => bs.map((b) => b.getBoundingClientRect().right))) {
       expect(box).toBeLessThanOrEqual(width);
     }
   });
@@ -41,10 +45,15 @@ test.describe('product catalogue', () => {
   test('filters by family and keeps the URL in step', async ({ page }) => {
     await page.goto('/products');
     await page.getByRole('button', { name: /Domestic & DIY/ }).click();
-    await expect(page.getByRole('status').filter({ hasText: 'Showing' })).toHaveText('Showing 4 of 20 categories');
+    await expect(page.getByRole('status').filter({ hasText: 'Showing' })).toHaveText(
+      'Showing 4 of 20 categories',
+    );
     await expect(page).toHaveURL(/category=domestic-diy/);
     await page.reload();
-    await expect(page.getByRole('button', { name: /Domestic & DIY/ })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByRole('button', { name: /Domestic & DIY/ })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
     await expect(page.locator('main h3')).toHaveCount(4);
   });
 
@@ -70,7 +79,9 @@ test.describe('product catalogue', () => {
     await page.goto('/products?category=industrial-workshop&utm_source=test');
     const search = page.getByLabel('Search products and categories');
     await search.fill('zzzz-unknown');
-    await expect(page.getByRole('heading', { name: 'No categories match your search' })).toBeVisible();
+    await expect(
+      page.getByRole('heading', { name: 'No categories match your search' }),
+    ).toBeVisible();
     await expect(page).toHaveURL(/q=zzzz-unknown/);
     await page.getByRole('button', { name: 'Clear filters and search' }).click();
     await expect(page.locator('[data-catalogue] li h3')).toHaveCount(20);
@@ -113,12 +124,20 @@ test.describe('quotation form safety (GBI-001)', () => {
     await expect(page.locator('#q-name')).toBeDisabled();
     await expect(page.locator('#q-details')).toBeDisabled();
     await expect(page.getByText('If the quote form is unavailable')).toBeVisible();
-    await expect(page.locator('main a[href="mailto:globalbalancein@gmail.com"]').first()).toBeVisible();
+    await expect(
+      page.locator('main a[href="mailto:globalbalancein@gmail.com"]').first(),
+    ).toBeVisible();
     await expect(page.locator('main a[href="tel:+263783732330"]').first()).toBeVisible();
-    await page.locator('#q-name').click({ force: true }).catch(() => undefined);
+    await page
+      .locator('#q-name')
+      .click({ force: true })
+      .catch(() => undefined);
     await page.keyboard.type(SYNTHETIC.name);
     await page.keyboard.press('Enter');
-    await page.getByRole('button', { name: 'Prepare email draft' }).click({ force: true }).catch(() => undefined);
+    await page
+      .getByRole('button', { name: 'Prepare email draft' })
+      .click({ force: true })
+      .catch(() => undefined);
     expect(page.url()).toMatch(/\/request-quote$/);
     expect(leaks()).toEqual([]);
     await context.close();
@@ -180,7 +199,9 @@ test.describe('quotation form behaviour (GBI-005)', () => {
     await expect(page.locator('#q-phone-error')).toBeVisible();
   });
 
-  test('accepts a short purchase request and a formatted Zimbabwean number, with no network submission', async ({ page }) => {
+  test('accepts a short purchase request and a formatted Zimbabwean number, with no network submission', async ({
+    page,
+  }) => {
     const leaks = recordRequests(page);
     await page.fill('#q-name', SYNTHETIC.name);
     await page.fill('#q-company', SYNTHETIC.company);
@@ -193,7 +214,9 @@ test.describe('quotation form behaviour (GBI-005)', () => {
     const href = await page.getByRole('link', { name: 'Open email app' }).getAttribute('href');
     expect(href).toMatch(/^mailto:globalbalancein@gmail\.com\?subject=/);
     const url = new URL(href!);
-    expect(url.searchParams.get('subject')).toBe('Quotation request: General enquiry (Example Procurement Ltd)');
+    expect(url.searchParams.get('subject')).toBe(
+      'Quotation request: General enquiry (Example Procurement Ltd)',
+    );
     expect(url.searchParams.get('body')).toContain('SYNTHETIC-TEST 100 M8 bolts');
     expect(url.searchParams.get('body')).toContain('Telephone: +263 (77) 000-0000');
     await expect(page.locator('#q-preview')).toHaveValue(/Subject: Quotation request/);
@@ -237,13 +260,19 @@ test.describe('quotation form behaviour (GBI-005)', () => {
       });
     });
     await page.getByRole('button', { name: 'Copy enquiry' }).click();
-    await expect(page.getByRole('status').filter({ hasText: 'Copy the selected text' })).toBeVisible();
+    await expect(
+      page.getByRole('status').filter({ hasText: 'Copy the selected text' }),
+    ).toBeVisible();
     await expect(page.locator('#q-preview')).toBeFocused();
   });
 
   test('field boundaries reach 3:1 contrast against white', async ({ page }) => {
     const ratio = await page.locator('#q-name').evaluate((el) => {
-      const parse = (c: string) => c.match(/\d+(\.\d+)?/g)!.slice(0, 3).map(Number);
+      const parse = (c: string) =>
+        c
+          .match(/\d+(\.\d+)?/g)!
+          .slice(0, 3)
+          .map(Number);
       const lum = ([r, g, b]: number[]) =>
         [r!, g!, b!]
           .map((v) => v / 255)
@@ -259,12 +288,42 @@ test.describe('quotation form behaviour (GBI-005)', () => {
 
 test.describe('contextual quotation links', () => {
   const cases: [string, string, string, string][] = [
-    ['/solutions/technology-security', 'Discuss a software project', 'technology-security', 'Software development'],
-    ['/solutions/technology-security', 'Discuss computer security installation', 'technology-security', 'Computer security systems installation'],
-    ['/solutions/construction-engineering', 'Request a renovation quote', 'construction-engineering', 'Renovations & building maintenance'],
-    ['/solutions/construction-engineering', 'Discuss project management', 'construction-engineering', 'Project management'],
-    ['/solutions/hardware-industrial', 'Send your list for a quote', 'hardware-industrial', 'Mixed or bulk order'],
-    ['/experience', 'Request a minor works quote', 'construction-engineering', 'Renovations & building maintenance'],
+    [
+      '/solutions/technology-security',
+      'Discuss a software project',
+      'technology-security',
+      'Software development',
+    ],
+    [
+      '/solutions/technology-security',
+      'Discuss computer security installation',
+      'technology-security',
+      'Computer security systems installation',
+    ],
+    [
+      '/solutions/construction-engineering',
+      'Request a renovation quote',
+      'construction-engineering',
+      'Renovations & building maintenance',
+    ],
+    [
+      '/solutions/construction-engineering',
+      'Discuss project management',
+      'construction-engineering',
+      'Project management',
+    ],
+    [
+      '/solutions/hardware-industrial',
+      'Send your list for a quote',
+      'hardware-industrial',
+      'Mixed or bulk order',
+    ],
+    [
+      '/experience',
+      'Request a minor works quote',
+      'construction-engineering',
+      'Renovations & building maintenance',
+    ],
   ];
   for (const [route, name, division, category] of cases) {
     test(`${route} → ${name}`, async ({ page }) => {
@@ -280,7 +339,9 @@ test.describe('contextual quotation links', () => {
   }
 
   test('legacy and unknown categories are handled safely', async ({ page }) => {
-    await page.goto('/request-quote?division=hardware-industrial&category=Fasteners%20%26%20fittings');
+    await page.goto(
+      '/request-quote?division=hardware-industrial&category=Fasteners%20%26%20fittings',
+    );
     await expect(page.locator('#q-category')).toHaveValue('Fasteners');
     await page.goto('/request-quote?category=%3Cscript%3Ex%3C%2Fscript%3E');
     await expect(page.locator('#q-division')).toHaveValue('not-sure');
@@ -292,7 +353,10 @@ test.describe('contextual quotation links', () => {
   test('direct contact options appear above the form on mobile', async ({ page }) => {
     test.skip(isDesktop(page), 'mobile only');
     await page.goto('/request-quote');
-    const call = await page.locator('main').getByRole('link', { name: /Call \+263 783 732 330/ }).boundingBox();
+    const call = await page
+      .locator('main')
+      .getByRole('link', { name: /Call \+263 783 732 330/ })
+      .boundingBox();
     const form = await page.locator('#q-name').boundingBox();
     expect(call!.y).toBeLessThan(form!.y);
     expect(call!.y).toBeLessThan(page.viewportSize()!.height);

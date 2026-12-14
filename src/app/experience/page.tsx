@@ -45,6 +45,7 @@ export default function ExperiencePage() {
         page="experience"
         eyebrow="Experience"
         title="How we support construction projects"
+        photo={photos.structureProgress}
         actions={
           <>
             <SiteLink href={RENOVATION} className="btn btn-primary">

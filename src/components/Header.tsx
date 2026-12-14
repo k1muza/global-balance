@@ -28,7 +28,10 @@ const COVERED_SELECTOR = '#main, [data-site-footer], [data-skip-link], [data-sit
 /** The thin navy ribbon above the main bar: motto, location and direct contact. */
 function Ribbon() {
   return (
-    <div data-site-ribbon className="bg-navy-950 text-[0.75rem] text-navy-100 min-[400px]:text-[0.8rem] sm:text-[0.82rem]">
+    <div
+      data-site-ribbon
+      className="bg-navy-950 text-[0.75rem] text-navy-100 min-[400px]:text-[0.8rem] sm:text-[0.82rem]"
+    >
       <div className="container-site flex min-h-9 items-center justify-between gap-2 sm:gap-4">
         <p className="flex items-center gap-3 whitespace-nowrap">
           <span className="font-display font-bold tracking-[0.01em] text-white">

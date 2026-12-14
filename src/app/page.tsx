@@ -126,7 +126,7 @@ export default function HomePage() {
                 sizes="(min-width: 1024px) 22vw, 33vw"
               />
               <HeroTile
-                photo={photos.electricalWorks}
+                photo={photos.surveyTeam}
                 label="Build"
                 className="aspect-[3/4] lg:aspect-[4/3.4]"
                 sizes="(min-width: 1024px) 22vw, 33vw"
@@ -138,7 +138,9 @@ export default function HomePage() {
                 sizes="(min-width: 1024px) 22vw, 33vw"
               />
             </div>
-            <p className="mt-3 text-xs text-navy-200">Illustrative photography from Unsplash.</p>
+            <p className="mt-3 text-xs text-navy-200 lg:text-right">
+              Build: company photo. Supply and Innovate: illustrative, Unsplash.
+            </p>
           </div>
         </div>
       </section>
