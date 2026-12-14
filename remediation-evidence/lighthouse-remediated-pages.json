@@ -1,0 +1,83 @@
+{
+  "method": "Lighthouse 12.8.2, --preset=desktop, one run per route on the remediated build",
+  "routes": {
+    "home": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 258,
+      "lcpMs": 589,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 337,
+      "totalKiB": 244,
+      "benchmarkIndex": 2514
+    },
+    "products": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 213,
+      "lcpMs": 510,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 226,
+      "totalKiB": 212,
+      "benchmarkIndex": 2675
+    },
+    "quote": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 213,
+      "lcpMs": 533,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 217,
+      "totalKiB": 211,
+      "benchmarkIndex": 2691
+    },
+    "technology": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 253,
+      "lcpMs": 572,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 271,
+      "totalKiB": 230,
+      "benchmarkIndex": 2617
+    },
+    "construction": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 258,
+      "lcpMs": 620,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 268,
+      "totalKiB": 287,
+      "benchmarkIndex": 2537
+    },
+    "contact": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 216,
+      "lcpMs": 535,
+      "tbtMs": 0,
+      "cls": 0,
+      "siMs": 231,
+      "totalKiB": 207,
+      "benchmarkIndex": 2734
+    }
+  }
+}

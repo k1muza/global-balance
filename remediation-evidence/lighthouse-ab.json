@@ -1,0 +1,461 @@
+{
+  "method": "Lighthouse 12.8.2, mobile default (simulated throttling), headless Chrome. Baseline (commit 888282e) and remediated builds served side by side and audited alternately, three rounds per route.",
+  "routes": {
+    "home": {
+      "baseline": {
+        "median": {
+          "perf": 90,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1528,
+          "lcpMs": 3468,
+          "tbtMs": 123,
+          "cls": 0,
+          "siMs": 1544,
+          "totalKiB": 554,
+          "benchmarkIndex": 1890
+        },
+        "runs": [
+          {
+            "perf": 90,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1528,
+            "lcpMs": 3469,
+            "tbtMs": 89,
+            "cls": 0,
+            "siMs": 1528,
+            "totalKiB": 554,
+            "benchmarkIndex": 1660
+          },
+          {
+            "perf": 90,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1544,
+            "lcpMs": 3329,
+            "tbtMs": 149,
+            "cls": 0,
+            "siMs": 1544,
+            "totalKiB": 554,
+            "benchmarkIndex": 1897
+          },
+          {
+            "perf": 90,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1527,
+            "lcpMs": 3468,
+            "tbtMs": 123,
+            "cls": 0,
+            "siMs": 1587,
+            "totalKiB": 554,
+            "benchmarkIndex": 1890
+          }
+        ]
+      },
+      "remediated": {
+        "median": {
+          "perf": 96,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 935,
+          "lcpMs": 2646,
+          "tbtMs": 90,
+          "cls": 0,
+          "siMs": 935,
+          "totalKiB": 239,
+          "benchmarkIndex": 2001
+        },
+        "runs": [
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 976,
+            "lcpMs": 2625,
+            "tbtMs": 82,
+            "cls": 0,
+            "siMs": 976,
+            "totalKiB": 239,
+            "benchmarkIndex": 1877
+          },
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 935,
+            "lcpMs": 2646,
+            "tbtMs": 91,
+            "cls": 0,
+            "siMs": 935,
+            "totalKiB": 239,
+            "benchmarkIndex": 2001
+          },
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 923,
+            "lcpMs": 2665,
+            "tbtMs": 90,
+            "cls": 0,
+            "siMs": 923,
+            "totalKiB": 239,
+            "benchmarkIndex": 2359
+          }
+        ]
+      }
+    },
+    "products": {
+      "baseline": {
+        "median": {
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1527,
+          "lcpMs": 2859,
+          "tbtMs": 173,
+          "cls": 0,
+          "siMs": 1527,
+          "totalKiB": 275,
+          "benchmarkIndex": 1982
+        },
+        "runs": [
+          {
+            "perf": 93,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1527,
+            "lcpMs": 2859,
+            "tbtMs": 173,
+            "cls": 0,
+            "siMs": 1527,
+            "totalKiB": 275,
+            "benchmarkIndex": 1957
+          },
+          {
+            "perf": 86,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 2435,
+            "lcpMs": 2990,
+            "tbtMs": 258,
+            "cls": 0,
+            "siMs": 2435,
+            "totalKiB": 275,
+            "benchmarkIndex": 1982
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1520,
+            "lcpMs": 2845,
+            "tbtMs": 86,
+            "cls": 0,
+            "siMs": 1520,
+            "totalKiB": 275,
+            "benchmarkIndex": 2714
+          }
+        ]
+      },
+      "remediated": {
+        "median": {
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 794,
+          "lcpMs": 2363,
+          "tbtMs": 113,
+          "cls": 0,
+          "siMs": 794,
+          "totalKiB": 216,
+          "benchmarkIndex": 2092
+        },
+        "runs": [
+          {
+            "perf": 92,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 887,
+            "lcpMs": 2486,
+            "tbtMs": 259,
+            "cls": 0.001,
+            "siMs": 926,
+            "totalKiB": 216,
+            "benchmarkIndex": 2018
+          },
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 794,
+            "lcpMs": 2363,
+            "tbtMs": 113,
+            "cls": 0,
+            "siMs": 794,
+            "totalKiB": 216,
+            "benchmarkIndex": 2092
+          },
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 768,
+            "lcpMs": 2329,
+            "tbtMs": 78,
+            "cls": 0,
+            "siMs": 768,
+            "totalKiB": 216,
+            "benchmarkIndex": 2669
+          }
+        ]
+      }
+    },
+    "quote": {
+      "baseline": {
+        "median": {
+          "perf": 94,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1530,
+          "lcpMs": 2900,
+          "tbtMs": 79,
+          "cls": 0.03,
+          "siMs": 1530,
+          "totalKiB": 307,
+          "benchmarkIndex": 2090
+        },
+        "runs": [
+          {
+            "perf": 94,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1532,
+            "lcpMs": 2942,
+            "tbtMs": 99,
+            "cls": 0.03,
+            "siMs": 1532,
+            "totalKiB": 307,
+            "benchmarkIndex": 2090
+          },
+          {
+            "perf": 94,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1530,
+            "lcpMs": 2900,
+            "tbtMs": 79,
+            "cls": 0.03,
+            "siMs": 1530,
+            "totalKiB": 307,
+            "benchmarkIndex": 2071
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1518,
+            "lcpMs": 2816,
+            "tbtMs": 43,
+            "cls": 0.03,
+            "siMs": 1518,
+            "totalKiB": 307,
+            "benchmarkIndex": 2561
+          }
+        ]
+      },
+      "remediated": {
+        "median": {
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 791,
+          "lcpMs": 2397,
+          "tbtMs": 117,
+          "cls": 0,
+          "siMs": 843,
+          "totalKiB": 227,
+          "benchmarkIndex": 2050
+        },
+        "runs": [
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 843,
+            "lcpMs": 2465,
+            "tbtMs": 117,
+            "cls": 0,
+            "siMs": 843,
+            "totalKiB": 227,
+            "benchmarkIndex": 2050
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 791,
+            "lcpMs": 2397,
+            "tbtMs": 188,
+            "cls": 0,
+            "siMs": 915,
+            "totalKiB": 227,
+            "benchmarkIndex": 1966
+          },
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 763,
+            "lcpMs": 2396,
+            "tbtMs": 40,
+            "cls": 0,
+            "siMs": 763,
+            "totalKiB": 227,
+            "benchmarkIndex": 2597
+          }
+        ]
+      }
+    },
+    "technology": {
+      "baseline": {
+        "median": {
+          "perf": 89,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1528,
+          "lcpMs": 2838,
+          "tbtMs": 178,
+          "cls": 0.112,
+          "siMs": 1528,
+          "totalKiB": 267,
+          "benchmarkIndex": 2075
+        },
+        "runs": [
+          {
+            "perf": 89,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1528,
+            "lcpMs": 2848,
+            "tbtMs": 178,
+            "cls": 0.112,
+            "siMs": 1528,
+            "totalKiB": 267,
+            "benchmarkIndex": 2075
+          },
+          {
+            "perf": 89,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1532,
+            "lcpMs": 2837,
+            "tbtMs": 197,
+            "cls": 0.112,
+            "siMs": 1532,
+            "totalKiB": 267,
+            "benchmarkIndex": 1944
+          },
+          {
+            "perf": 91,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1515,
+            "lcpMs": 2838,
+            "tbtMs": 78,
+            "cls": 0.112,
+            "siMs": 1515,
+            "totalKiB": 267,
+            "benchmarkIndex": 2689
+          }
+        ]
+      },
+      "remediated": {
+        "median": {
+          "perf": 96,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 919,
+          "lcpMs": 2614,
+          "tbtMs": 127,
+          "cls": 0,
+          "siMs": 919,
+          "totalKiB": 239,
+          "benchmarkIndex": 2012
+        },
+        "runs": [
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 941,
+            "lcpMs": 2602,
+            "tbtMs": 127,
+            "cls": 0,
+            "siMs": 948,
+            "totalKiB": 239,
+            "benchmarkIndex": 2012
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 919,
+            "lcpMs": 2614,
+            "tbtMs": 147,
+            "cls": 0,
+            "siMs": 919,
+            "totalKiB": 239,
+            "benchmarkIndex": 1881
+          },
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 916,
+            "lcpMs": 2646,
+            "tbtMs": 56,
+            "cls": 0,
+            "siMs": 916,
+            "totalKiB": 239,
+            "benchmarkIndex": 2574
+          }
+        ]
+      }
+    }
+  }
+}

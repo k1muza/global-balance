@@ -1,0 +1,621 @@
+{
+  "method": "Three cold navigations per route/profile, cache disabled. mobile-constrained: 390x844, 150 ms latency, 400/200 kbit/s, 4x CPU via CDP. observedBlockingMs: sum of long-task time over 50 ms after FCP (a lab proxy, not Lighthouse TBT). validationMs: longest Event Timing duration (pointerdown/pointerup/click) for an empty submit on the quote form.",
+  "summary": [
+    {
+      "profile": "desktop-local home",
+      "lcpMedianMs": 1948,
+      "lcpRangeMs": [1332, 3652],
+      "clsMax": 0.001,
+      "blockingRangeMs": [0, 197],
+      "requests": 14,
+      "transferredKB": 575
+    },
+    {
+      "profile": "desktop-local products",
+      "lcpMedianMs": 732,
+      "lcpRangeMs": [672, 856],
+      "clsMax": 0.001,
+      "blockingRangeMs": [0, 81],
+      "requests": 11,
+      "transferredKB": 275
+    },
+    {
+      "profile": "desktop-local quote",
+      "lcpMedianMs": 816,
+      "lcpRangeMs": [620, 820],
+      "clsMax": 0.001,
+      "blockingRangeMs": [88, 295],
+      "validationMsRange": [56, 176],
+      "requests": 12,
+      "transferredKB": 281
+    },
+    {
+      "profile": "desktop-local technology",
+      "lcpMedianMs": 772,
+      "lcpRangeMs": [596, 1004],
+      "clsMax": 0.006,
+      "blockingRangeMs": [0, 85],
+      "requests": 11,
+      "transferredKB": 266
+    },
+    {
+      "profile": "mobile-constrained home",
+      "lcpMedianMs": 8748,
+      "lcpRangeMs": [8712, 9060],
+      "clsMax": 0,
+      "blockingRangeMs": [136, 751],
+      "requests": 12,
+      "transferredKB": 416
+    },
+    {
+      "profile": "mobile-constrained products",
+      "lcpMedianMs": 2868,
+      "lcpRangeMs": [2856, 2988],
+      "clsMax": 0,
+      "blockingRangeMs": [512, 749],
+      "requests": 11,
+      "transferredKB": 295
+    },
+    {
+      "profile": "mobile-constrained quote",
+      "lcpMedianMs": 2716,
+      "lcpRangeMs": [2488, 2720],
+      "clsMax": 0,
+      "blockingRangeMs": [202, 459],
+      "validationMsRange": [88, 160],
+      "requests": 11,
+      "transferredKB": 282
+    },
+    {
+      "profile": "mobile-constrained technology",
+      "lcpMedianMs": 2752,
+      "lcpRangeMs": [2056, 2972],
+      "clsMax": 0,
+      "blockingRangeMs": [148, 601],
+      "requests": 11,
+      "transferredKB": 287
+    }
+  ],
+  "runs": [
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 1,
+      "fcp": 3352,
+      "lcp": 3652,
+      "lcpTag": "IMG",
+      "cls": 0.001,
+      "observedBlockingMs": 197,
+      "load": 4129,
+      "requestCount": 14,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 308393,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 574878
+    },
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 2,
+      "fcp": 1700,
+      "lcp": 1948,
+      "lcpTag": "IMG",
+      "cls": 0.001,
+      "observedBlockingMs": 140,
+      "load": 1817,
+      "requestCount": 13,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 254803,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 521288
+    },
+    {
+      "mode": "desktop-local",
+      "route": "home",
+      "run": 3,
+      "fcp": 1332,
+      "lcp": 1332,
+      "lcpTag": "IMG",
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 1841,
+      "requestCount": 13,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 254803,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 521288
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 1,
+      "fcp": 856,
+      "lcp": 856,
+      "lcpTag": "H1",
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 938,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 274632
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 2,
+      "fcp": 672,
+      "lcp": 672,
+      "lcpTag": "H1",
+      "cls": 0.001,
+      "observedBlockingMs": 0,
+      "load": 840,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 274632
+    },
+    {
+      "mode": "desktop-local",
+      "route": "products",
+      "run": 3,
+      "fcp": 732,
+      "lcp": 732,
+      "lcpTag": "H1",
+      "cls": 0.001,
+      "observedBlockingMs": 81,
+      "load": 944,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 274632
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 1,
+      "fcp": 620,
+      "lcp": 620,
+      "lcpTag": "P",
+      "cls": 0.001,
+      "observedBlockingMs": 295,
+      "load": 1024,
+      "validationMs": 176,
+      "eventTiming": [
+        ["pointerdown", 176],
+        ["pointerup", 176],
+        ["click", 176]
+      ],
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 30654,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 280621
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 2,
+      "fcp": 820,
+      "lcp": 820,
+      "lcpTag": "P",
+      "cls": 0.001,
+      "observedBlockingMs": 88,
+      "load": 1151,
+      "validationMs": 56,
+      "eventTiming": [
+        ["pointerdown", 56],
+        ["pointerup", 56],
+        ["click", 56]
+      ],
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 30654,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 280621
+    },
+    {
+      "mode": "desktop-local",
+      "route": "quote",
+      "run": 3,
+      "fcp": 816,
+      "lcp": 816,
+      "lcpTag": "P",
+      "cls": 0.001,
+      "observedBlockingMs": 91,
+      "load": 1039,
+      "validationMs": 56,
+      "eventTiming": [
+        ["pointerdown", 56],
+        ["pointerup", 56],
+        ["click", 56]
+      ],
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 30654,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 280621
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 1,
+      "fcp": 1004,
+      "lcp": 1004,
+      "lcpTag": "H1",
+      "cls": 0.006,
+      "observedBlockingMs": 0,
+      "load": 1189,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 266324
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 2,
+      "fcp": 772,
+      "lcp": 772,
+      "lcpTag": "H1",
+      "cls": 0.006,
+      "observedBlockingMs": 0,
+      "load": 979,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 266324
+    },
+    {
+      "mode": "desktop-local",
+      "route": "technology",
+      "run": 3,
+      "fcp": 596,
+      "lcp": 596,
+      "lcpTag": "H1",
+      "cls": 0.004,
+      "observedBlockingMs": 85,
+      "load": 942,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 11932,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 266324
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 1,
+      "fcp": 3344,
+      "lcp": 8712,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "observedBlockingMs": 374,
+      "load": 8683,
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 149382,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 415867
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 2,
+      "fcp": 3116,
+      "lcp": 8748,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "observedBlockingMs": 136,
+      "load": 8716,
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 149382,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 415867
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "home",
+      "run": 3,
+      "fcp": 2960,
+      "lcp": 9060,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "observedBlockingMs": 751,
+      "load": 9043,
+      "requestCount": 12,
+      "transferredBytes": {
+        "html": 36349,
+        "js": 141832,
+        "css": 10939,
+        "image": 149382,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 415867
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 1,
+      "fcp": 2856,
+      "lcp": 2856,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 520,
+      "load": 6990,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 295174
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 2,
+      "fcp": 2988,
+      "lcp": 2988,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 749,
+      "load": 7050,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 295174
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "products",
+      "run": 3,
+      "fcp": 2868,
+      "lcp": 2868,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 512,
+      "load": 6946,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 32564,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 295174
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 1,
+      "fcp": 2488,
+      "lcp": 2488,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 202,
+      "load": 6154,
+      "validationMs": 160,
+      "eventTiming": [
+        ["pointerdown", 160],
+        ["pointerup", 160],
+        ["click", 160]
+      ],
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 282441
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 2,
+      "fcp": 2716,
+      "lcp": 2716,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 350,
+      "load": 6348,
+      "validationMs": 144,
+      "eventTiming": [
+        ["pointerdown", 144],
+        ["pointerup", 144],
+        ["click", 144]
+      ],
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 282441
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "quote",
+      "run": 3,
+      "fcp": 2720,
+      "lcp": 2720,
+      "lcpTag": "P",
+      "cls": 0,
+      "observedBlockingMs": 459,
+      "load": 6545,
+      "validationMs": 88,
+      "eventTiming": [
+        ["pointerdown", 88],
+        ["pointerup", 88],
+        ["click", 88]
+      ],
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 19831,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 282441
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 1,
+      "fcp": 2972,
+      "lcp": 2972,
+      "lcpTag": "H1",
+      "cls": 0,
+      "observedBlockingMs": 601,
+      "load": 6745,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 286866
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 2,
+      "fcp": 2752,
+      "lcp": 2752,
+      "lcpTag": "H1",
+      "cls": 0,
+      "observedBlockingMs": 148,
+      "load": 6379,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 286866
+    },
+    {
+      "mode": "mobile-constrained",
+      "route": "technology",
+      "run": 3,
+      "fcp": 2056,
+      "lcp": 2056,
+      "lcpTag": "H1",
+      "cls": 0,
+      "observedBlockingMs": 487,
+      "load": 6689,
+      "requestCount": 11,
+      "transferredBytes": {
+        "html": 24256,
+        "js": 141832,
+        "css": 10939,
+        "image": 32474,
+        "font": 73500,
+        "other": 3865
+      },
+      "transferred": 286866
+    }
+  ]
+}

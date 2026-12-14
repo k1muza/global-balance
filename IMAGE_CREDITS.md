@@ -1,41 +1,58 @@
 # Image credits and sources
 
-## Photographs in use
+All photographs are registered in `src/data/images.ts`. Each entry records its `source`
+(`company` or `unsplash`), alt text, visible credit and focal point. Next.js serves them as
+responsive AVIF/WebP derivatives from the originals in `src/assets/photos/`.
 
-All photographs currently on the site were extracted from the company's own **2025 company profile PDF** (`Global Balance Investments_120355.pdf`, pages 5–11). They are stored in `src/assets/photos/` and published as responsive WebP derivatives.
+**Policy:** the company's own photographs are used wherever one fits the subject. Unsplash
+photography is used only where the company has no suitable photograph of its own, mainly for
+Supply (hardware) and Innovate (technology). Unsplash images are illustrative and are never
+captioned as company work, projects or staff. Every photo caption names its source, and a
+Playwright test (`tests/site.spec.ts`, "every photo caption names its source") enforces this.
 
-| File                             | Profile page | Used on                                                       | Notes                                   |
-| -------------------------------- | ------------ | ------------------------------------------------------------- | --------------------------------------- |
-| `profile-survey-team.jpg`        | 8            | Home hero, Construction hero, Solutions, Experience, OG image | Site team around a surveying instrument |
-| `profile-structure-progress.jpg` | 11           | Home intro, CTA band, Experience                              | Building under construction             |
-| `profile-reinforcement-mesh.jpg` | 6            | Home divisions, Solutions hero, Construction, Experience      | Slab reinforcement                      |
-| `profile-masonry-works.jpg`      | 7            | About hero, Home, Construction, Experience                    | Masonry and scaffold                    |
-| `profile-site-slab-pour.jpg`     | 5            | Experience hero, About, Home                                  | Slab and formwork                       |
-| `profile-crane-scaffold.jpg`     | 9            | Home, Construction, Experience                                | Crane and scaffolding                   |
+## Company photographs
 
-Every use is labelled "Photograph: company profile" or accompanied by a note that the images illustrate the type of work supported and are **not presented as named or completed projects**.
+These come from the company's own 2025 company profile. The owner confirmed during the remediation
+(December 2026) that they are the company's own and should be preferred. They are captioned
+"Photo: Global Balance Investments" and are not presented as named or completed projects.
 
-**Provenance to confirm (see CONTENT_ASSUMPTIONS.md):** the business owner should confirm that the company holds the right to publish these photographs and that they depict work it was involved in. The overalls in `profile-survey-team.jpg` carry a logo that should be checked.
+| File                             | Shows                                         | Used on                                      |
+| -------------------------------- | --------------------------------------------- | -------------------------------------------- |
+| `profile-survey-team.jpg`        | Site team around a surveying instrument       | About intro, Construction gallery            |
+| `profile-site-slab-pour.jpg`     | Crew setting up column formwork on a slab     | Construction intro                           |
+| `profile-structure-progress.jpg` | Two-storey building frame under construction  | Solutions (Build section), Experience intro  |
+| `profile-masonry-works.jpg`      | Workers fixing a steel beam above brick walls | Home hero (Build tile), Construction gallery |
+| `profile-reinforcement-mesh.jpg` | Slab reinforcement mesh                       | Construction gallery                         |
+| `profile-crane-scaffold.jpg`     | Mobile crane beside scaffolded brick walls    | Construction gallery                         |
 
-## Unsplash photography — not yet added
+Still open for the owner: the overalls in `profile-survey-team.jpg` carry a logo. Check that it is
+the company's own or a partner's that may be shown. `profile-crane-scaffold.jpg` is only 381 × 511 px,
+so it is used only as a small gallery tile. A higher-resolution original would allow wider use.
 
-The brief asked for curated Unsplash photography (warehouses, tools, construction professionals, software teams, server rooms). During this build the development environment could not reach `unsplash.com` or `images.unsplash.com`, and the browser connection attempts failed, so **no Unsplash images were downloaded**. No hot-linked or random-image URLs were used.
+## Unsplash photographs
 
-To add them later:
+These are used under the [Unsplash Licence](https://unsplash.com/license), which allows free
+commercial use without permission. Attribution is not required, but it is given anyway. Each file was
+downloaded through the photo's official download link, which redirected to `images.unsplash.com` and so
+confirmed a free (non-Unsplash+) photo. Nothing is hot-linked.
 
-1. Download each chosen photo from its Unsplash page (or via the Unsplash API, triggering the download endpoint as the API guidelines require).
-2. Add it to `src/assets/photos/` and register it in `src/data/images.ts` with `source: 'unsplash'` and a credit of the form `Photo by <Name> on Unsplash`.
-3. Add a row below with the photo URL, photographer and placement.
+| File                             | Photographer      | Unsplash page                           | Used on                                                                                  |
+| -------------------------------- | ----------------- | --------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `supply-fasteners.jpg`           | Bernd Dittrich    | https://unsplash.com/photos/0jnmSeGzRRg | Home hero (Supply tile)                                                                  |
+| `supply-tool-wall.jpg`           | Barn Images       | https://unsplash.com/photos/t5YUoHW6zRo | Hardware intro, Solutions (Supply section)                                               |
+| `supply-welding.jpg`             | Reilly Cook       | https://unsplash.com/photos/9XGnTrc8oGQ | Hardware ordering section                                                                |
+| `build-electrical-works.jpg`     | Emmanuel Ikwuegbu | https://unsplash.com/photos/_2AlIm-F6pw | Experience, "Minor renovations and maintenance" (no company photo of minor works exists) |
+| `innovate-software-planning.jpg` | Vitaly Gariev     | https://unsplash.com/photos/Q3xWisdE54Q | Technology intro, Solutions (Innovate section)                                           |
+| `innovate-workstation.jpg`       | litoon dev        | https://unsplash.com/photos/NOZETh4j2FE | Home hero (Innovate tile), Technology brief section                                      |
 
-Suggested placements: Hardware division hero and home panel (workshop tools / hardware store), Technology division hero and home panel (developers or network infrastructure), About page secondary image. Unsplash images must never be captioned as company projects or staff.
-
-| Photo URL | Photographer | Placement | Licence          |
-| --------- | ------------ | --------- | ---------------- |
-| —         | —            | —         | Unsplash Licence |
+The home hero names the mix of sources directly under the photo tiles ("Build: company photo. Supply and
+Innovate: illustrative, Unsplash."). Replace any Unsplash image with a company photograph as one
+becomes available: add the file, register it in `src/data/images.ts` with `source: 'company'`, and
+update the tables above.
 
 ## Brand assets
 
-- `src/assets/brand/logo-lockup.png`, `logo-full.png`, `public/favicon.ico`, `public/icon-*.png`, `public/apple-touch-icon.png`: derived from the supplied `GB Global Sustainable Investment Logo` (white background removed; navigation version omits the tagline).
-- `public/og-image.jpg`: composed from the logo and `profile-survey-team.jpg`.
-- Icons: [Lucide](https://lucide.dev) (ISC licence).
-- Fonts: Manrope and Inter, self-hosted via Fontsource (SIL Open Font Licence).
+- `src/assets/brand/logo-lockup.png`, `public/favicon.ico`, `public/icon-*.png`, `public/apple-touch-icon.png`: derived from the supplied GB Global logo (white background removed).
+- `public/og-image.jpg` (1200 × 630): generated by `scripts/build-og-image.mjs` from the logo lockup with typographic panels. It contains no photograph.
+- Icons: inline SVG paths derived from [Lucide](https://lucide.dev) (ISC licence).
+- Fonts: Manrope variable font (headings, buttons, navigation) from Fontsource, self-hosted via `next/font/local` (SIL Open Font Licence). Body text uses the system UI font stack.

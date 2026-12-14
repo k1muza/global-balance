@@ -1,0 +1,11 @@
+{
+  "method": "Quote route at 390x844 (DPR 2.625, touch), page settled 1.5 s, then CPU throttled 4x via CDP and the submit button clicked with every field empty. Value: longest Event Timing duration (pointerdown/pointerup/click) in ms. Six cold contexts per batch; batches alternate between builds on the same host to share its load.",
+  "host": "Intel i7-1255U laptop with the owner's own browser running; Lighthouse benchmarkIndex varied 175-2150 during the session",
+  "batches": [
+    { "build": "remediated", "samplesMs": [104, 112, 192, 224, 232, 264], "medianMs": 208 },
+    { "build": "baseline", "samplesMs": [56, 80, 184, 224, 240, 296], "medianMs": 204 },
+    { "build": "remediated", "samplesMs": [104, 136, 136, 200, 280, 288], "medianMs": 168 },
+    { "build": "baseline", "samplesMs": [112, 128, 144, 184, 264, 272], "medianMs": 164 }
+  ],
+  "conclusion": "No measurable difference between builds on this host; host variance (56-296 ms) exceeds any difference. The review recorded 240-280 ms on its host. The 200 ms aim is not reliably met by either build."
+}

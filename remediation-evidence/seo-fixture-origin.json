@@ -1,0 +1,119 @@
+{
+  "origin": "https://www.gbi-fixture.co.zw",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw",
+      "ogUrl": "https://www.gbi-fixture.co.zw",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "LocalBusiness"]
+    },
+    {
+      "route": "/solutions",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/solutions",
+      "ogUrl": "https://www.gbi-fixture.co.zw/solutions",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList"]
+    },
+    {
+      "route": "/solutions/hardware-industrial",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/solutions/hardware-industrial",
+      "ogUrl": "https://www.gbi-fixture.co.zw/solutions/hardware-industrial",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList", "Service"]
+    },
+    {
+      "route": "/solutions/construction-engineering",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/solutions/construction-engineering",
+      "ogUrl": "https://www.gbi-fixture.co.zw/solutions/construction-engineering",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList", "Service"]
+    },
+    {
+      "route": "/solutions/technology-security",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/solutions/technology-security",
+      "ogUrl": "https://www.gbi-fixture.co.zw/solutions/technology-security",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList", "Service"]
+    },
+    {
+      "route": "/products",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/products",
+      "ogUrl": "https://www.gbi-fixture.co.zw/products",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList", "ItemList"]
+    },
+    {
+      "route": "/experience",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/experience",
+      "ogUrl": "https://www.gbi-fixture.co.zw/experience",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList"]
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/about",
+      "ogUrl": "https://www.gbi-fixture.co.zw/about",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["AboutPage", "BreadcrumbList", "LocalBusiness"]
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/contact",
+      "ogUrl": "https://www.gbi-fixture.co.zw/contact",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["ContactPage", "BreadcrumbList", "LocalBusiness"]
+    },
+    {
+      "route": "/request-quote",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/request-quote",
+      "ogUrl": "https://www.gbi-fixture.co.zw/request-quote",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList"]
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "canonical": "https://www.gbi-fixture.co.zw/privacy",
+      "ogUrl": "https://www.gbi-fixture.co.zw/privacy",
+      "ogImage": "https://www.gbi-fixture.co.zw/og-image.jpg",
+      "types": ["WebPage", "BreadcrumbList"]
+    }
+  ],
+  "problems": [],
+  "sitemap": [
+    "https://www.gbi-fixture.co.zw/",
+    "https://www.gbi-fixture.co.zw/solutions",
+    "https://www.gbi-fixture.co.zw/solutions/hardware-industrial",
+    "https://www.gbi-fixture.co.zw/solutions/construction-engineering",
+    "https://www.gbi-fixture.co.zw/solutions/technology-security",
+    "https://www.gbi-fixture.co.zw/products",
+    "https://www.gbi-fixture.co.zw/experience",
+    "https://www.gbi-fixture.co.zw/about",
+    "https://www.gbi-fixture.co.zw/contact",
+    "https://www.gbi-fixture.co.zw/request-quote",
+    "https://www.gbi-fixture.co.zw/privacy"
+  ],
+  "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://www.gbi-fixture.co.zw/sitemap.xml\n",
+  "notFound": {
+    "status": 404,
+    "title": "Page not found | Global Balance Investments",
+    "noindex": true,
+    "canonical": null
+  },
+  "ogImage": {
+    "status": 200,
+    "type": "image/jpeg",
+    "bytes": 51213
+  }
+}

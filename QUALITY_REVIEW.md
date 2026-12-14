@@ -1,25 +1,27 @@
 # Quality review
 
-Review run on 14 December 2026 against the production build, served by `next start` and checked with Playwright in headless Chromium.
+Final checks run on 14 December 2026 against the production build (`next start`), after the
+remediation in `WEBSITE_REMEDIATION_REPORT.md`. Raw output is in `remediation-evidence/`.
 
 ## Automated checks
 
-| Check                                  | Result                                                                                                  |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `npm run build`                        | Passed; 11 content routes, not-found page, `robots.txt` and `sitemap.xml` generated.                    |
-| `npm run check`                        | Passed with no TypeScript errors.                                                                       |
-| `npm run lint`                         | Passed with no ESLint errors.                                                                           |
-| Playwright desktop and mobile projects | **82 passed, 12 skipped, 0 failed.** Viewport-specific cases are skipped in the other project.          |
-| axe-core WCAG A/AA checks              | No detected violations on the 11 content routes at desktop and mobile sizes.                            |
-| Responsive widths                      | No horizontal overflow at 1920, 1440, 1280, 1024, 768, 430, 390, 375 or 320px.                          |
-| Route health                           | Titles and descriptions are unique; page images, internal links and browser requests all passed checks. |
-| Quote and catalogue flows              | Division/category preselection, validation, email generation, copying, filtering and search passed.     |
-
-Lighthouse scores have not been remeasured after the Next.js migration.
+| Check                                  | Result                                                                                                   |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `npm run build`                        | Passed: 15/15 routes prerendered as static content                                                       |
+| `tsc --noEmit`, `eslint .`             | Passed with no errors                                                                                    |
+| `npm audit`                            | 0 vulnerabilities                                                                                        |
+| Playwright desktop and mobile projects | **167 passed, 0 failed, 19 skipped.** Skipped cases are viewport-specific and run in the other project.  |
+| axe-core (WCAG 2.0/2.1/2.2 A and AA)   | No violations on 11 routes at desktop and mobile sizes, or on the open mobile menu                       |
+| Responsive widths                      | No horizontal overflow at 1920, 1440, 1280, 1024, 768, 430, 390, 375 or 320 px                           |
+| Lighthouse mobile (median of 3)        | Performance 96–97; accessibility, best practices and SEO 100 on Home, Products, Quote and Technology     |
+| Lighthouse desktop                     | 100 in all four categories on Home, Products, Quote, Technology, Construction and Contact                |
+| Constrained mobile Home                | LCP 2.79 s median (was 8.75 s); 273 kB transferred (was 416 kB)                                          |
+| Release metadata                       | Verified with a fixture origin: canonicals, sitemap, robots, absolute OG and JSON-LD URLs, 404 `noindex` |
 
 ## Remaining limitations
 
 - No screen-reader testing with NVDA or VoiceOver was performed.
-- The quote form opens the visitor's email application; it does not send enquiries unless a form endpoint is configured.
-- Some photos come from the company profile and are about 1000px wide. The Hardware and Technology divisions use illustrated plates until suitable photography is available.
-- Business details in `CONTENT_ASSUMPTIONS.md` need owner confirmation before launch.
+- The quote form prepares an email in the visitor's own email app; nothing is sent from the site.
+- The Supply and Innovate divisions use credited Unsplash photographs until company photos are available.
+- Lighthouse LCP is 2.6 s on Home and Technology, slightly above the 2.5 s goal.
+- Business details listed in `CONTENT_ASSUMPTIONS.md` need owner confirmation before launch.
